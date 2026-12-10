@@ -14,8 +14,9 @@
  *   search (either)             ?ftvs_q=<words>
  *
  * Gideo does not say how its rows are laid out, so the first row of videos becomes the banner, a row named
- * "Featured" the slider, and rows of series become tiles; Faith Stream sends each row's layout. Either can be
- * changed per row under Faith Stream > Channel page.
+ * "Featured" the slider, a row of videos named like "Faith Stories" (or testimonies) story cards with what each
+ * person said, and rows of series become tiles; Faith Stream sends each row's layout. Either can be changed per
+ * row under Faith Stream > Channel page.
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -28,7 +29,9 @@ class FTVS_Channel {
 	const LIVE_VAR   = 'ftvs_live';
 	const Q_VAR      = 'ftvs_q';
 	// How a home row is laid out; "auto" is whatever the channel (or our guess) says.
-	const STYLES = array( 'auto', 'hero', 'slider', 'tiles', 'videos', 'hide' );
+	const STYLES = array( 'auto', 'hero', 'slider', 'tiles', 'videos', 'stories', 'hide' );
+	// Rows of testimony videos, by name: "Faith Stories", "Stories of hope", "Testimonies", "Historias".
+	const STORIES_RE = '/\bstor(y|ies)\b|testimon|historias?\b|testimonios?/i';
 	// A group page (Kids Rock) shows one row per series inside it; each is its own (cached) listing.
 	const MAX_SECTIONS = 30;
 	const REGISTRY_MAX = 3000;
@@ -468,6 +471,9 @@ class FTVS_Channel {
 			}
 			foreach ( $home['rows'] as $row ) {
 				$style = in_array( $row['style'], array( 'hero', 'slider', 'tiles', 'videos' ), true ) ? $row['style'] : ( $row['children'] ? 'tiles' : 'videos' );
+				if ( 'videos' === $style && ! $row['children'] && self::stories_name( $row['category']['title'] ) ) {
+					$style = 'stories';
+				}
 				self::remember( '', array( $row['category'] ) );
 				// A series in the Featured slider belongs to its own group, not to "Featured" (breadcrumbs, Back).
 				self::remember( 'slider' === $style ? '' : $row['category']['id'], $row['children'] );
@@ -491,14 +497,14 @@ class FTVS_Channel {
 					$style = preg_match( '/featured/i', $row['title'] ) ? 'slider' : 'tiles';
 				} else {
 					// The old TV site's banner is its first row when that row holds a video.
-					$style = 0 === $i && ! empty( $row['videos'] ) ? 'hero' : 'videos';
+					$style = 0 === $i && ! empty( $row['videos'] ) ? 'hero' : ( self::stories_name( $row['title'] ) ? 'stories' : 'videos' );
 				}
 				self::remember( '', array( $row ) );
 				self::remember( 'slider' === $style ? '' : $row['id'], $kids );
 				$rows[] = array_merge(
 					$row,
 					array(
-						'style'      => ! empty( $row['style'] ) && in_array( $row['style'], array( 'hero', 'slider', 'tiles', 'videos' ), true ) ? $row['style'] : $style,
+						'style'      => ! empty( $row['style'] ) && in_array( $row['style'], array( 'hero', 'slider', 'tiles', 'videos', 'stories' ), true ) ? $row['style'] : $style,
 						'videos'     => null, // fetched only when the row shows videos
 						'categories' => $kids,
 					)
@@ -512,6 +518,24 @@ class FTVS_Channel {
 			}
 		}
 		return $rows;
+	}
+
+	/** Is this the name of a row of testimony videos ("Faith Stories")? */
+	public static function stories_name( $title ) {
+		return 1 === preg_match( self::STORIES_RE, (string) $title );
+	}
+
+	/** Does this series show story cards: a home row laid out as stories, or a row of videos named like one? */
+	private static function is_stories( $id, $title ) {
+		$rows = self::home_rows();
+		if ( ! is_wp_error( $rows ) ) {
+			foreach ( $rows as $row ) {
+				if ( $row['id'] === $id ) {
+					return 'stories' === $row['style'];
+				}
+			}
+		}
+		return self::stories_name( $title );
 	}
 
 	/** A row's videos (Gideo lists them only when asked). */
@@ -529,7 +553,7 @@ class FTVS_Channel {
 			return self::trouble( $rows );
 		}
 		foreach ( $rows as $i => $row ) {
-			if ( in_array( $row['style'], array( 'hero', 'videos' ), true ) || ( 'hide' !== $row['style'] && ! $row['categories'] ) ) {
+			if ( in_array( $row['style'], array( 'hero', 'videos', 'stories' ), true ) || ( 'hide' !== $row['style'] && ! $row['categories'] ) ) {
 				$rows[ $i ]['videos'] = self::row_videos( $row );
 			}
 		}
@@ -579,11 +603,12 @@ class FTVS_Channel {
 				$html .= self::row( $row['title'], self::link( 'series', $row['id'], '', $ctx ), 'series|' . $row['id'] . '|', 'tiles', $items );
 				continue;
 			}
-			$items = array();
+			$items   = array();
+			$stories = 'stories' === $style;
 			foreach ( $videos as $video ) {
-				$items[] = self::video_card( $video, $row['id'], $ctx );
+				$items[] = $stories ? self::story_card( $video, $row['id'], $ctx ) : self::video_card( $video, $row['id'], $ctx );
 			}
-			$html .= self::row( $row['title'], self::link( 'series', $row['id'], '', $ctx ), 'series|' . $row['id'] . '|', 'videos', $items );
+			$html .= self::row( $row['title'], self::link( 'series', $row['id'], '', $ctx ), 'series|' . $row['id'] . '|', $stories ? 'stories' : 'videos', $items );
 		}
 		if ( '' === $html && '' === $hero_html ) {
 			return array(
@@ -707,6 +732,7 @@ class FTVS_Channel {
 		$crumbs   = self::crumbs( $id, $data );
 		$parent   = $crumbs ? $crumbs[ count( $crumbs ) - 1 ] : null;
 		$videos   = $data['videos'];
+		$stories  = $videos && self::is_stories( $id, $info['title'] );
 		$sections = $videos ? array() : self::sections( $data );
 		$art      = '' !== $info['image'] ? $info['image'] : ( $videos ? self::big( $videos[0] ) : '' );
 		if ( '' === $art ) {
@@ -729,7 +755,10 @@ class FTVS_Channel {
 				<?php endif; ?>
 				<p class="ftvc-series__count">
 					<?php
-					if ( $videos ) {
+					if ( $stories ) {
+						/* translators: %s: number of stories (testimony videos) */
+						echo esc_html( sprintf( _n( '%s story', '%s stories', count( $videos ), 'faith-tv-series' ), number_format_i18n( count( $videos ) ) ) );
+					} elseif ( $videos ) {
 						/* translators: %s: number of videos */
 						echo esc_html( sprintf( _n( '%s video', '%s videos', count( $videos ), 'faith-tv-series' ), number_format_i18n( count( $videos ) ) ) );
 					} elseif ( $data['categories'] ) {
@@ -775,9 +804,9 @@ class FTVS_Channel {
 			echo '</ul></div></div>';
 		}
 		if ( $videos ) {
-			echo '<div class="ftvc-rows"><div>' . ( $data['categories'] ? '<h3 class="ftvc-label">' . esc_html__( 'Videos', 'faith-tv-series' ) . '</h3>' : '' ) . '<ul class="ftvc-grid" role="list">';
+			echo '<div class="ftvc-rows"><div>' . ( $data['categories'] ? '<h3 class="ftvc-label">' . esc_html__( 'Videos', 'faith-tv-series' ) . '</h3>' : '' ) . '<ul class="' . ( $stories ? 'ftvc-grid ftvc-grid--stories' : 'ftvc-grid' ) . '" role="list">';
 			foreach ( $videos as $video ) {
-				echo '<li>' . self::video_card( $video, $id, $ctx ) . '</li>'; // phpcs:ignore WordPress.Security.EscapeOutput
+				echo '<li>' . ( $stories ? self::story_card( $video, $id, $ctx ) : self::video_card( $video, $id, $ctx ) ) . '</li>'; // phpcs:ignore WordPress.Security.EscapeOutput
 			}
 			echo '</ul></div></div>';
 		}
@@ -1303,6 +1332,19 @@ class FTVS_Channel {
 			. self::art( $video['image'], '', $video['title'], false, $extra )
 			. '<span class="ftvc-card__title">' . esc_html( $video['title'] ) . '</span>'
 			. ( '' !== $meta ? '<span class="ftvc-card__meta">' . esc_html( $meta ) . '</span>' : '' )
+			. '</a>';
+	}
+
+	/** A story card: the picture, what they said, and the story's name and length. */
+	private static function story_card( $video, $in, $ctx ) {
+		$said  = FTVS_Renderer::story_quote( $video['description'] );
+		$extra = $video['length'] > 0 ? '<span class="ftvc-dur">' . esc_html( FTVS_Renderer::duration( $video['length'] ) ) . '</span>' : '';
+		/* translators: %s: the story's title */
+		$label = sprintf( __( 'Watch their story: %s', 'faith-tv-series' ), $video['title'] );
+		return '<a class="ftvc-card ftvc-card--story" href="' . esc_url( self::link( 'video', $video['id'], $in, $ctx ) ) . '" data-ftvc="' . esc_attr( 'video|' . $video['id'] . '|' . $in ) . '" data-id="' . esc_attr( $video['id'] ) . '" aria-label="' . esc_attr( $label ) . '">'
+			. self::art( $video['image'], '', $video['title'], false, $extra )
+			. ( '' !== $said['quote'] ? '<span class="ftvc-card__quote">' . esc_html( $said['quote'] ) . '</span>' : '' )
+			. '<span class="ftvc-card__title">' . esc_html( $video['title'] ) . '</span>'
 			. '</a>';
 	}
 

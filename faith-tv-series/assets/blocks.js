@@ -35,7 +35,8 @@
 			{ value: 'coverflow', label: __('3D carousel', 'faith-tv-series') },
 			{ value: 'list', label: __('Featured + list', 'faith-tv-series') },
 			{ value: 'row', label: __('Sliding row', 'faith-tv-series') },
-			{ value: 'grid', label: __('Grid', 'faith-tv-series') }
+			{ value: 'grid', label: __('Grid', 'faith-tv-series') },
+			{ value: 'stories', label: __('Faith Stories (a quote first)', 'faith-tv-series') }
 		];
 	}
 
@@ -89,7 +90,9 @@
 						ctl(c.SelectControl, { label: __('Background', 'faith-tv-series'), value: a.theme, options: THEMES, onChange: set(props, 'theme') }),
 						ctl(c.TextControl, { label: __('Heading (optional)', 'faith-tv-series'), value: a.title, onChange: set(props, 'title') }),
 						ctl(c.TextControl, { label: __('Small line above it (optional)', 'faith-tv-series'), value: a.eyebrow, onChange: set(props, 'eyebrow') }),
-						ctl(c.RangeControl, { label: __('Rotate every (seconds, 0 = off)', 'faith-tv-series'), value: a.autoplay, min: 0, max: 60, onChange: set(props, 'autoplay') }),
+						a.layout === 'stories' ? ctl(c.TextControl, { label: __('Second button (optional)', 'faith-tv-series'), help: __('Beside "Watch their story", like "Share your story".', 'faith-tv-series'), value: a.buttonLabel, onChange: set(props, 'buttonLabel') }) : null,
+						a.layout === 'stories' ? ctl(c.TextControl, { label: __('Second button link', 'faith-tv-series'), type: 'url', placeholder: 'https://', value: a.buttonUrl, onChange: set(props, 'buttonUrl') }) : null,
+						a.layout === 'stories' ? null : ctl(c.RangeControl, { label: __('Rotate every (seconds, 0 = off)', 'faith-tv-series'), value: a.autoplay, min: 0, max: 60, onChange: set(props, 'autoplay') }),
 						ctl(c.ToggleControl, { label: __('Open videos on your channel instead of here', 'faith-tv-series'), checked: !!a.openChannel, onChange: set(props, 'openChannel') })
 					),
 					el(c.PanelBody, { title: __('Schedule (optional)', 'faith-tv-series'), initialOpen: false },

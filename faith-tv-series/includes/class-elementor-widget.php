@@ -87,8 +87,30 @@ class FTVS_Elementor_Widget extends \Elementor\Widget_Base {
 					'list'      => __( 'Featured + list', 'faith-tv-series' ),
 					'row'       => __( 'Sliding row', 'faith-tv-series' ),
 					'grid'      => __( 'Grid', 'faith-tv-series' ),
+					'stories'   => __( 'Faith Stories (a quote first, for testimony videos)', 'faith-tv-series' ),
 				),
 				'default' => 'default',
+			)
+		);
+
+		$this->add_control(
+			'button_label',
+			array(
+				'label'       => __( 'Second button (optional)', 'faith-tv-series' ),
+				'type'        => \Elementor\Controls_Manager::TEXT,
+				'placeholder' => __( 'Share your story', 'faith-tv-series' ),
+				'description' => __( 'Shown beside "Watch their story", for example a link to a form where people can tell you their own story.', 'faith-tv-series' ),
+				'condition'   => array( 'layout' => 'stories' ),
+			)
+		);
+
+		$this->add_control(
+			'button_url',
+			array(
+				'label'       => __( 'Second button link', 'faith-tv-series' ),
+				'type'        => \Elementor\Controls_Manager::TEXT,
+				'placeholder' => 'https://',
+				'condition'   => array( 'layout' => 'stories' ),
 			)
 		);
 
@@ -172,7 +194,7 @@ class FTVS_Elementor_Widget extends \Elementor\Widget_Base {
 				'label'       => __( 'Label over each featured series', 'faith-tv-series' ),
 				'type'        => \Elementor\Controls_Manager::TEXT,
 				'description' => __( 'Leave empty for the site default (Faith Stream > Look & feel) or the category name.', 'faith-tv-series' ),
-				'condition'   => array( 'layout' => array( 'default', 'showcase', 'coverflow', 'list' ) ),
+				'condition'   => array( 'layout' => array( 'default', 'showcase', 'coverflow', 'list', 'stories' ) ),
 			)
 		);
 
@@ -335,6 +357,8 @@ class FTVS_Elementor_Widget extends \Elementor\Widget_Base {
 				'label'        => '' !== trim( (string) ( isset( $s['label'] ) ? $s['label'] : '' ) ) ? $s['label'] : null,
 				'badge'        => $this->badge( $s ),
 				'autoplay'     => isset( $s['autoplay'] ) ? $s['autoplay'] : 7,
+				'button_label' => isset( $s['button_label'] ) ? (string) $s['button_label'] : '',
+				'button_url'   => isset( $s['button_url'] ) ? (string) $s['button_url'] : '',
 			)
 		);
 		echo $html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- FTVS_Renderer escapes every value it prints.

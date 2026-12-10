@@ -69,6 +69,7 @@ class FTVS_Embed {
 			'list'      => 900,
 			'row'       => 380,
 			'grid'      => 720,
+			'stories'   => 860,
 			'video'     => 520,
 			'live'      => 520,
 			'library'   => 900,

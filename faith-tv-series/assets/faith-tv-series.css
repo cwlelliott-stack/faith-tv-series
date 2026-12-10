@@ -1044,6 +1044,169 @@
 	box-shadow: inset 0 0 0 1px currentColor;
 }
 
+/* ---------- Faith Stories: testimony videos, what someone said first ---------- */
+
+.ftvs-stories {
+	container-type: inline-size;
+}
+
+.ftvs-stories__feature {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+	align-items: center;
+	gap: clamp(24px, 4vw, 60px);
+}
+
+.ftvs-stories__art .ftvs__thumb {
+	border: 4px solid #fff;
+	box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+.ftvs--light .ftvs-stories__art .ftvs__thumb {
+	border-color: transparent;
+	box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+}
+
+.ftvs-stories__art .ftvs__play {
+	opacity: 0.95;
+}
+
+.ftvs-stories__art:hover .ftvs__thumb,
+.ftvs-stories__art:focus-visible .ftvs__thumb {
+	transform: none;
+}
+
+.ftvs-stories__quote {
+	margin: 4px 0 22px;
+	padding: 0;
+	border: 0;
+	background: none;
+}
+
+/* One big crimson quote mark, then their words. */
+.ftvs-stories__quote::before {
+	content: "\201C";
+	display: block;
+	height: 0.42em;
+	margin: 0 0 4px -0.05em;
+	color: var(--ftvs-accent);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(88px, 10cqw, 136px);
+	font-weight: 700;
+	font-style: normal;
+	line-height: 0.9;
+}
+
+.ftvs-stories__quote p {
+	display: -webkit-box;
+	margin: 0;
+	overflow: hidden;
+	color: var(--ftvs-text-color, var(--ftvs-text));
+	font-family: var(--ftvs-font);
+	font-size: var(--ftvs-text-size, clamp(21px, 2.5cqw, 30px));
+	font-style: italic;
+	font-weight: 500;
+	line-height: 1.32;
+	text-wrap: pretty;
+	-webkit-line-clamp: 7;
+	-webkit-box-orient: vertical;
+}
+
+/* A few words ("I never pushed, but I prayed.") can be big. */
+.ftvs-stories__quote.is-short p {
+	font-size: var(--ftvs-text-size, clamp(26px, 3.6cqw, 44px));
+	line-height: 1.18;
+}
+
+.ftvs-stories .ftvs-stories__title {
+	color: var(--ftvs-series-color, var(--ftvs-text));
+	font-size: var(--ftvs-series-size, clamp(24px, 3.2cqw, 40px));
+	line-height: 1;
+}
+
+.ftvs-stories .ftvs-feature__desc {
+	color: var(--ftvs-text-color, var(--ftvs-muted));
+}
+
+.ftvs-stories .ftvs-feature__meta {
+	margin-top: 10px;
+}
+
+.ftvs-stories .ftvs-show__actions {
+	margin-top: 24px;
+}
+
+.ftvs-stories__label {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: clamp(32px, 5cqw, 56px) 0 4px;
+	color: var(--ftvs-meta-color, inherit);
+	font-family: var(--ftvs-font);
+	font-size: 12px;
+	font-weight: 800;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+}
+
+.ftvs-stories__label::after {
+	content: "";
+	flex: 1;
+	border-top: 1px solid rgba(128, 128, 128, 0.25);
+	border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+}
+
+.ftvs-story__quote {
+	display: -webkit-box;
+	margin-top: 14px;
+	overflow: hidden;
+	color: var(--ftvs-text-color, var(--ftvs-muted));
+	font-family: var(--ftvs-font);
+	font-size: 15px;
+	font-style: italic;
+	line-height: 1.45;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+.ftvs-story__quote::before {
+	content: "\201C";
+	color: var(--ftvs-accent-text);
+	font-style: normal;
+	font-weight: 800;
+}
+
+.ftvs-story__quote::after {
+	content: "\201D";
+}
+
+.ftvs-story .ftvs__name {
+	margin-top: 10px;
+	font-size: var(--ftvs-card-size, 14px);
+}
+
+@container (max-width: 760px) {
+	.ftvs-stories__feature {
+		grid-template-columns: 1fr;
+		gap: 18px;
+	}
+	.ftvs-stories__quote::before {
+		font-size: 84px;
+	}
+	.ftvs-stories__quote p {
+		font-size: var(--ftvs-text-size, 21px);
+	}
+	.ftvs-stories__quote.is-short p {
+		font-size: var(--ftvs-text-size, 27px);
+	}
+	.ftvs-stories .ftvs-show__actions .ftvs-btn {
+		flex: 1 1 auto;
+	}
+	.ftvs-stories__more {
+		--ftvs-card-w: clamp(210px, 70cqw, 290px);
+	}
+}
+
 /* ---------- Phone vs desktop versions ---------- */
 
 @media (max-width: 767px) {

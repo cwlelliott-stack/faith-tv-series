@@ -1016,7 +1016,7 @@ class FTVS_Admin {
 				</div>
 			<?php endforeach; ?>
 		</div>
-		<p class="ftvs-muted ftvs-small"><?php esc_html_e( 'Tip: click a series name to copy its own shortcode. Shortcode options: layout="showcase|coverflow|list|row|grid|library", mobile_layout="auto|same|list|coverflow|row", title="...", eyebrow="...", limit="6", play="faithtv", theme="light", video="<video id>" (one video), from="2026-03-01" until="2026-04-06" otherwise="<category>" (show only between dates), next="off" or next_label="..." next_url="..." (the button after watching). Also [faith_tv_live] for Sunday live and [faith_tv_library] for the sermon library.', 'faith-tv-series' ); ?></p>
+		<p class="ftvs-muted ftvs-small"><?php esc_html_e( 'Tip: click a series name to copy its own shortcode. Shortcode options: layout="showcase|coverflow|list|row|grid|stories|library", button_label="..." button_url="..." (stories), mobile_layout="auto|same|list|coverflow|row", title="...", eyebrow="...", limit="6", play="faithtv", theme="light", video="<video id>" (one video), from="2026-03-01" until="2026-04-06" otherwise="<category>" (show only between dates), next="off" or next_label="..." next_url="..." (the button after watching). Also [faith_tv_live] for Sunday live and [faith_tv_library] for the sermon library.', 'faith-tv-series' ); ?></p>
 		<?php
 	}
 
@@ -1034,8 +1034,9 @@ class FTVS_Admin {
 			'hero'   => __( 'Big banner', 'faith-tv-series' ),
 			'slider' => __( 'Featured slider', 'faith-tv-series' ),
 			'tiles'  => __( 'Series tiles', 'faith-tv-series' ),
-			'videos' => __( 'Row of videos', 'faith-tv-series' ),
-			'hide'   => __( 'Hidden', 'faith-tv-series' ),
+			'videos'  => __( 'Row of videos', 'faith-tv-series' ),
+			'stories' => __( 'Faith Stories (with what each person said)', 'faith-tv-series' ),
+			'hide'    => __( 'Hidden', 'faith-tv-series' ),
 		);
 		$code     = '[faith_tv_channel]';
 		?>
@@ -1567,6 +1568,7 @@ class FTVS_Admin {
 			'list'      => __( 'Featured + list', 'faith-tv-series' ),
 			'showcase'  => __( 'Showcase', 'faith-tv-series' ),
 			'coverflow' => __( '3D carousel', 'faith-tv-series' ),
+			'stories'   => __( 'Faith Stories', 'faith-tv-series' ),
 		);
 		$heights = array();
 		foreach ( array_keys( $layouts ) as $layout ) {
@@ -1886,6 +1888,7 @@ class FTVS_Admin {
 			'list'      => __( 'Featured + list', 'faith-tv-series' ),
 			'row'       => __( 'Row', 'faith-tv-series' ),
 			'grid'      => __( 'Grid', 'faith-tv-series' ),
+			'stories'   => __( 'Faith Stories', 'faith-tv-series' ),
 			'library'   => __( 'Sermon library', 'faith-tv-series' ),
 		);
 		return isset( $names[ $value ] ) ? $names[ $value ] : (string) $value;

@@ -479,6 +479,76 @@ function test_renderer_render_each_layout_has_its_own_root_class() {
 	}
 }
 
+/* ---------------------------------------------------------------- render(): Faith Stories */
+
+function test_renderer_story_quote_takes_off_the_quote_marks() {
+	assert_same( array( 'quote' => 'I never pushed, but I prayed.', 'text' => '' ), FTVS_Renderer::story_quote( '"I never pushed, but I prayed."' ) );
+	assert_same( 'I had 10,000 reasons why I couldn' . "\u{2019}" . 't go back.', FTVS_Renderer::story_quote( "\u{201C}" . 'I had 10,000 reasons why I couldn' . "\u{2019}" . 't go back.' . "\u{201D}" )['quote'], 'curly quotes, and the apostrophe inside stays' );
+	assert_same( 'When altar call comes, that\'s my time.', FTVS_Renderer::story_quote( "  \"When altar call comes, that's my time.\"\n" )['quote'] );
+	assert_same( array( 'quote' => '', 'text' => 'This is Precious & Roberto\'s Faith Story.' ), FTVS_Renderer::story_quote( 'This is Precious & Roberto\'s Faith Story.' ), 'not a quote: plain text' );
+	assert_same( array( 'quote' => '', 'text' => '""' ), FTVS_Renderer::story_quote( '""' ), 'empty quote marks are not a quote' );
+	assert_same( array( 'quote' => '', 'text' => '' ), FTVS_Renderer::story_quote( '' ) );
+}
+
+/** Faith Stories on Gideo: three testimony videos, the newest with a short quote. */
+function ftvs_t_stories_gideo() {
+	ftvs_t_gideo();
+	$cat = str_repeat( 'a', 32 );
+	$vid = function ( $id, $title, $desc, $length ) use ( $cat ) {
+		return '<video id="' . $id . '"><type>video</type><parent>' . $cat . '</parent><title>' . $title . '</title><description>' . $desc . '</description><image>https://cdn.gideo.video/img/' . $id . '.jpg</image><fhdimage>https://cdn.gideo.video/img/' . $id . '-fhd.jpg</fhdimage><length>' . $length . '</length><added>2026-12-08 15:32:23</added></video>';
+	};
+	ftvs_t_route(
+		'CategoryID=' . $cat,
+		ftvs_t_gideo_xml(
+			$vid( 'st01', 'How Prayer Changed Our Story', '"I never pushed, but I prayed."', 897 )
+			. $vid( 'st02', 'A Place to Grow', "\u{201C}" . 'The atmosphere was so joyful. Each of the greeters were waving and welcoming us. That first visit was very welcoming.' . "\u{201D}", 626 )
+			. $vid( 'st03', 'Made New', 'Tom &amp; Ann tell how they came back.', 30 )
+		)
+	);
+	ftvs_t_route( 'cmd=getCategoryChildren', ftvs_t_gideo_xml( '<category id="' . $cat . '"><title>Faith Stories</title><description></description><videos>3</videos><subcategories>0</subcategories></category>' ) );
+	return $cat;
+}
+
+function test_renderer_render_stories_quote_first() {
+	$cat  = ftvs_t_stories_gideo();
+	$html = FTVS_Renderer::render(
+		array(
+			'category'     => $cat,
+			'layout'       => 'stories',
+			'button_label' => 'Share your story',
+			'button_url'   => 'https://example.org/story',
+		)
+	);
+	assert_contains( 'data-layout="stories"', $html );
+	assert_not_contains( 'ftvs-only-mobile', $html, 'phones get the same layout: one copy of the section' );
+	assert_matches( '#<blockquote class="ftvs-stories__quote is-short"><p>I never pushed, but I prayed\.</p></blockquote>#', $html, 'the newest story\'s quote, big, without its quote marks' );
+	assert_true( strpos( $html, 'ftvs-stories__quote' ) < strpos( $html, 'How Prayer Changed Our Story</h3>' ), 'what they said comes before the title' );
+	assert_contains( '>15 min<', $html, 'a story\'s length in minutes' );
+	assert_contains( 'Watch their story', $html );
+	assert_contains( 'aria-label="Watch their story: A Place to Grow"', $html );
+	assert_contains( '<span class="ftvs-story__quote">The atmosphere was so joyful.', $html, 'each of the others with a line of what they said' );
+	assert_contains( 'href="https://example.org/story"', $html );
+	assert_contains( '>Share your story<', $html );
+	assert_contains( 'More stories', $html );
+	assert_contains( '>1 min<', $html, 'a story under a minute still says 1 min' );
+	assert_not_contains( '<span class="ftvs-story__quote">Tom', $html, 'a description that is not a quote is not shown as one' );
+	assert_same( array( 'st01', 'st02', 'st03' ), array_values( array_unique( ftvs_t_card_ids( $html ) ) ), 'the featured story and both others play here' );
+}
+
+function test_renderer_render_stories_without_a_second_button() {
+	$cat  = ftvs_t_stories_gideo();
+	$html = FTVS_Renderer::render(
+		array(
+			'category'     => $cat,
+			'layout'       => 'stories',
+			'button_label' => 'Share your story',
+			'button_url'   => 'javascript:alert(1)',
+		)
+	);
+	assert_not_contains( 'Share your story', $html, 'a button needs a real link' );
+	assert_not_contains( 'javascript:', $html );
+}
+
 function test_renderer_render_uses_the_site_layout_when_the_section_has_none() {
 	ftvs_t_demo( array( 'layout' => 'grid' ) );
 	ftvs_t_admin();

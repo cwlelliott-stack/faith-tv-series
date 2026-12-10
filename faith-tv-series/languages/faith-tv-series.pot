@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Faith TV Series 1.3.0\n"
+"Project-Id-Version: Faith TV Series 1.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/faith-tv-series\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-30T19:06:45+00:00\n"
+"POT-Creation-Date: 2026-12-10T13:41:03+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: faith-tv-series\n"
@@ -18,7 +18,7 @@ msgstr ""
 #: faith-tv-series.php
 #: includes/class-admin.php:99
 #: includes/class-elementor-widget.php:17
-#: assets/blocks.js:70
+#: assets/blocks.js:71
 msgid "Faith TV Series"
 msgstr ""
 
@@ -44,7 +44,7 @@ msgstr ""
 #: includes/class-admin.php:61
 #: includes/class-admin.php:415
 #: includes/class-admin.php:710
-#: includes/class-admin.php:1871
+#: includes/class-admin.php:1873
 #: includes/class-elementor-widget.php:46
 #: includes/class-health.php:320
 msgid "Faith Stream"
@@ -64,34 +64,34 @@ msgid "Church"
 msgstr ""
 
 #: includes/class-admin.php:73
-#: includes/class-admin.php:1136
-#: includes/class-admin.php:1789
-#: includes/class-channel.php:771
-#: includes/class-channel.php:1191
-#: includes/class-channel.php:1330
+#: includes/class-admin.php:1137
+#: includes/class-admin.php:1791
+#: includes/class-channel.php:807
+#: includes/class-channel.php:1227
+#: includes/class-channel.php:1379
 #: includes/class-embed.php:57
 msgid "Videos"
 msgstr ""
 
 #: includes/class-admin.php:74
-#: includes/class-admin.php:1042
+#: includes/class-admin.php:1043
 msgid "Channel page"
 msgstr ""
 
 #: includes/class-admin.php:75
-#: includes/class-admin.php:1195
+#: includes/class-admin.php:1196
 msgid "Look & feel"
 msgstr ""
 
 #: includes/class-admin.php:76
-#: includes/class-admin.php:1329
+#: includes/class-admin.php:1330
 msgid "Player"
 msgstr ""
 
 #: includes/class-admin.php:77
-#: includes/class-admin.php:1447
-#: includes/class-admin.php:1585
-#: includes/class-admin.php:1790
+#: includes/class-admin.php:1448
+#: includes/class-admin.php:1587
+#: includes/class-admin.php:1792
 msgid "Sunday live"
 msgstr ""
 
@@ -100,7 +100,7 @@ msgid "Embed"
 msgstr ""
 
 #: includes/class-admin.php:79
-#: includes/class-admin.php:1675
+#: includes/class-admin.php:1677
 msgid "Health"
 msgstr ""
 
@@ -204,7 +204,7 @@ msgid "Connect your church"
 msgstr ""
 
 #: includes/class-admin.php:495
-#: includes/class-admin.php:1874
+#: includes/class-admin.php:1876
 msgid "Sample videos"
 msgstr ""
 
@@ -255,12 +255,12 @@ msgid "Rows on your channel"
 msgstr ""
 
 #: includes/class-admin.php:534
-#: includes/class-admin.php:1373
-#: includes/class-admin.php:1378
-#: includes/class-blocks.php:202
-#: includes/class-channel.php:764
-#: includes/class-channel.php:890
-#: includes/class-channel.php:1184
+#: includes/class-admin.php:1374
+#: includes/class-admin.php:1379
+#: includes/class-blocks.php:206
+#: includes/class-channel.php:800
+#: includes/class-channel.php:926
+#: includes/class-channel.php:1220
 #: includes/class-manual.php:51
 #: includes/class-manual.php:103
 #: includes/class-youtube-client.php:117
@@ -268,12 +268,12 @@ msgid "Series"
 msgstr ""
 
 #: includes/class-admin.php:535
-#: includes/class-admin.php:1227
+#: includes/class-admin.php:1228
 msgid "Layout on computers"
 msgstr ""
 
 #: includes/class-admin.php:536
-#: includes/class-admin.php:1231
+#: includes/class-admin.php:1232
 msgid "Layout on phones"
 msgstr ""
 
@@ -286,7 +286,7 @@ msgid "Check for new videos every"
 msgstr ""
 
 #: includes/class-admin.php:552
-#: includes/class-admin.php:1489
+#: includes/class-admin.php:1490
 msgid "minutes"
 msgstr ""
 
@@ -301,12 +301,12 @@ msgstr ""
 #: includes/class-admin.php:557
 #: includes/class-admin.php:585
 #: includes/class-admin.php:617
-#: includes/class-admin.php:1099
-#: includes/class-admin.php:1158
-#: includes/class-admin.php:1262
-#: includes/class-admin.php:1428
-#: includes/class-admin.php:1525
-#: includes/class-admin.php:1757
+#: includes/class-admin.php:1100
+#: includes/class-admin.php:1159
+#: includes/class-admin.php:1263
+#: includes/class-admin.php:1429
+#: includes/class-admin.php:1526
+#: includes/class-admin.php:1759
 msgid "Save"
 msgstr ""
 
@@ -323,18 +323,18 @@ msgid "Pick the page where people watch (or let us make one). Every message then
 msgstr ""
 
 #: includes/class-admin.php:578
-#: includes/class-admin.php:1092
+#: includes/class-admin.php:1093
 #: includes/class-health.php:410
 msgid "Watch page"
 msgstr ""
 
 #: includes/class-admin.php:580
-#: includes/class-admin.php:1094
+#: includes/class-admin.php:1095
 msgid "- No Watch page -"
 msgstr ""
 
 #: includes/class-admin.php:582
-#: includes/class-admin.php:1096
+#: includes/class-admin.php:1097
 msgid "draft"
 msgstr ""
 
@@ -389,8 +389,8 @@ msgstr ""
 #: includes/class-admin.php:653
 #: includes/class-admin.php:654
 #: includes/class-admin.php:922
-#: includes/class-admin.php:1084
-#: includes/class-admin.php:1530
+#: includes/class-admin.php:1085
+#: includes/class-admin.php:1531
 msgid "Copy"
 msgstr ""
 
@@ -469,7 +469,7 @@ msgid "Your church has a TV website and apps on Gideo, for example tv.yourchurch
 msgstr ""
 
 #: includes/class-admin.php:719
-#: includes/class-admin.php:1873
+#: includes/class-admin.php:1875
 msgid "YouTube"
 msgstr ""
 
@@ -506,13 +506,13 @@ msgid "Talk to us"
 msgstr ""
 
 #: includes/class-admin.php:755
-#: includes/class-channel.php:1310
-#: includes/class-renderer.php:1178
+#: includes/class-channel.php:1359
+#: includes/class-renderer.php:1315
 msgid "Back"
 msgstr ""
 
 #: includes/class-admin.php:758
-#: includes/class-renderer.php:1196
+#: includes/class-renderer.php:1333
 msgid "Cancel"
 msgstr ""
 
@@ -689,12 +689,12 @@ msgstr ""
 
 #. translators: %s: search words
 #: includes/class-admin.php:963
-#: includes/class-channel.php:341
-#: includes/class-channel.php:442
-#: includes/class-channel.php:1160
-#: includes/class-channel.php:1164
-#: includes/class-channel.php:1202
-#: includes/class-renderer.php:958
+#: includes/class-channel.php:351
+#: includes/class-channel.php:452
+#: includes/class-channel.php:1196
+#: includes/class-channel.php:1200
+#: includes/class-channel.php:1238
+#: includes/class-renderer.php:1095
 msgid "Search"
 msgstr ""
 
@@ -703,7 +703,7 @@ msgid "Search categories"
 msgstr ""
 
 #: includes/class-admin.php:976
-#: includes/class-admin.php:1590
+#: includes/class-admin.php:1592
 msgid "Newest messages (automatic)"
 msgstr ""
 
@@ -741,7 +741,7 @@ msgid "Open on your channel"
 msgstr ""
 
 #: includes/class-admin.php:1019
-msgid "Tip: click a series name to copy its own shortcode. Shortcode options: layout=\"showcase|coverflow|list|row|grid|library\", mobile_layout=\"auto|same|list|coverflow|row\", title=\"...\", eyebrow=\"...\", limit=\"6\", play=\"faithtv\", theme=\"light\", video=\"<video id>\" (one video), from=\"2026-03-01\" until=\"2026-04-06\" otherwise=\"<category>\" (show only between dates), next=\"off\" or next_label=\"...\" next_url=\"...\" (the button after watching). Also [faith_tv_live] for Sunday live and [faith_tv_library] for the sermon library."
+msgid "Tip: click a series name to copy its own shortcode. Shortcode options: layout=\"showcase|coverflow|list|row|grid|stories|library\", button_label=\"...\" button_url=\"...\" (stories), mobile_layout=\"auto|same|list|coverflow|row\", title=\"...\", eyebrow=\"...\", limit=\"6\", play=\"faithtv\", theme=\"light\", video=\"<video id>\" (one video), from=\"2026-03-01\" until=\"2026-04-06\" otherwise=\"<category>\" (show only between dates), next=\"off\" or next_label=\"...\" next_url=\"...\" (the button after watching). Also [faith_tv_live] for Sunday live and [faith_tv_library] for the sermon library."
 msgstr ""
 
 #: includes/class-admin.php:1034
@@ -761,124 +761,128 @@ msgid "Row of videos"
 msgstr ""
 
 #: includes/class-admin.php:1038
+msgid "Faith Stories (with what each person said)"
+msgstr ""
+
+#: includes/class-admin.php:1039
 msgid "Hidden"
 msgstr ""
 
-#: includes/class-admin.php:1043
+#: includes/class-admin.php:1044
 msgid "Your whole channel on one page of your website, laid out like your TV site: the big banner, the Featured slider, a row for each group of series, series pages, the player and search. People browse and watch without ever leaving your website."
 msgstr ""
 
-#: includes/class-admin.php:1046
+#: includes/class-admin.php:1047
 msgid "1. Put the channel on a page"
 msgstr ""
 
 #. translators: %s: page address
-#: includes/class-admin.php:1051
+#: includes/class-admin.php:1052
 #, php-format
 msgid "Your channel is on %s. Series pages and every message have their own address under it."
 msgstr ""
 
 #. translators: %s: page title
-#: includes/class-admin.php:1058
+#: includes/class-admin.php:1059
 #, php-format
 msgid "Your Watch page (%s) does not have the channel on it yet. Add it with one of the three ways below, or pick another page in step 2."
 msgstr ""
 
-#: includes/class-admin.php:1063
+#: includes/class-admin.php:1064
 msgid "Create my channel page"
 msgstr ""
 
-#: includes/class-admin.php:1064
+#: includes/class-admin.php:1065
 msgid "Makes a draft page with the whole channel, full width, and opens it so you can look it over and publish."
 msgstr ""
 
-#: includes/class-admin.php:1064
+#: includes/class-admin.php:1065
 msgid "Makes a draft page with the whole channel, full width, makes it your Watch page, and opens it so you can look it over and publish."
 msgstr ""
 
-#: includes/class-admin.php:1068
-#: includes/class-admin.php:1786
+#: includes/class-admin.php:1069
+#: includes/class-admin.php:1788
 msgid "Elementor"
 msgstr ""
 
-#: includes/class-admin.php:1070
+#: includes/class-admin.php:1071
 msgid "Edit the page with Elementor."
 msgstr ""
 
-#: includes/class-admin.php:1071
+#: includes/class-admin.php:1072
 msgid "Add a section (or container) and set its Content Width to Full Width."
 msgstr ""
 
-#: includes/class-admin.php:1072
+#: includes/class-admin.php:1073
 msgid "Search the widgets for \"Faith TV Channel\" and drag it in."
 msgstr ""
 
-#: includes/class-admin.php:1076
+#: includes/class-admin.php:1077
 msgid "Block editor"
 msgstr ""
 
-#: includes/class-admin.php:1078
+#: includes/class-admin.php:1079
 msgid "Add the block \"Faith TV Channel\"."
 msgstr ""
 
-#: includes/class-admin.php:1079
+#: includes/class-admin.php:1080
 msgid "It starts full width; keep it that way."
 msgstr ""
 
-#: includes/class-admin.php:1083
 #: includes/class-admin.php:1084
-#: includes/class-admin.php:1784
+#: includes/class-admin.php:1085
+#: includes/class-admin.php:1786
 #: includes/class-manual.php:376
 msgid "Shortcode"
 msgstr ""
 
-#: includes/class-admin.php:1088
+#: includes/class-admin.php:1089
 msgid "2. Make it your Watch page"
 msgstr ""
 
-#: includes/class-admin.php:1089
+#: includes/class-admin.php:1090
 msgid "Pick the page the channel is on. It then gets tidy addresses (yourchurch.com/watch/series/long-game/), every message gets its own page that shows up in Google, and shared links open right on it. The page must be published."
 msgstr ""
 
-#: includes/class-admin.php:1096
+#: includes/class-admin.php:1097
 msgid "has the channel"
 msgstr ""
 
-#: includes/class-admin.php:1105
+#: includes/class-admin.php:1106
 msgid "3. How it looks"
 msgstr ""
 
-#: includes/class-admin.php:1107
+#: includes/class-admin.php:1108
 msgid "Name in the bar"
 msgstr ""
 
-#: includes/class-admin.php:1108
+#: includes/class-admin.php:1109
 msgid "Logo instead of the name (picture address, optional)"
 msgstr ""
 
-#: includes/class-admin.php:1110
+#: includes/class-admin.php:1111
 msgid "Two words or more: the last word is white and the rest is in your church color, like FAITH TV. A logo should be light on a dark background, about 40 pixels tall."
 msgstr ""
 
-#: includes/class-admin.php:1112
+#: includes/class-admin.php:1113
 msgid "A dimmed black-and-white photo behind the rows (the banner's picture), like the TV site"
 msgstr ""
 
-#: includes/class-admin.php:1114
+#: includes/class-admin.php:1115
 msgid "Rows on the channel's home"
 msgstr ""
 
-#: includes/class-admin.php:1115
+#: includes/class-admin.php:1116
 msgid "Automatic uses the layout each row has on Faith Stream. Change any row here, or hide it."
 msgstr ""
 
-#: includes/class-admin.php:1115
+#: includes/class-admin.php:1116
 msgid "Your channel does not say how each row is laid out, so Automatic guesses: the first row of videos is the big banner, a row named Featured is the slider, and rows of series are tiles. Change any row here, or hide it."
 msgstr ""
 
 #. translators: %d: number of series inside this category
-#: includes/class-admin.php:1135
-#: includes/class-renderer.php:377
+#: includes/class-admin.php:1136
+#: includes/class-renderer.php:392
 #, php-format
 msgid "%d series"
 msgid_plural "%d series"
@@ -886,670 +890,675 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: row name
-#: includes/class-admin.php:1141
+#: includes/class-admin.php:1142
 #, php-format
 msgid "Layout of %s"
 msgstr ""
 
 #. translators: %s: the layout picked automatically
-#: includes/class-admin.php:1146
+#: includes/class-admin.php:1147
 #, php-format
 msgid "Automatic (%s)"
 msgstr ""
 
-#: includes/class-admin.php:1169
+#: includes/class-admin.php:1170
 msgid "Crimson"
 msgstr ""
 
-#: includes/class-admin.php:1170
+#: includes/class-admin.php:1171
 msgid "Navy"
 msgstr ""
 
-#: includes/class-admin.php:1171
+#: includes/class-admin.php:1172
 msgid "Purple"
 msgstr ""
 
-#: includes/class-admin.php:1172
+#: includes/class-admin.php:1173
 msgid "Teal"
 msgstr ""
 
-#: includes/class-admin.php:1173
+#: includes/class-admin.php:1174
 msgid "Green"
 msgstr ""
 
-#: includes/class-admin.php:1174
+#: includes/class-admin.php:1175
 msgid "Black"
-msgstr ""
-
-#: includes/class-admin.php:1177
-#: includes/class-admin.php:1568
-#: includes/class-admin.php:1884
-#: includes/class-elementor-widget.php:107
-#: assets/blocks.js:34
-msgid "Showcase"
 msgstr ""
 
 #: includes/class-admin.php:1178
 #: includes/class-admin.php:1569
-#: includes/class-admin.php:1885
+#: includes/class-admin.php:1886
+#: includes/class-elementor-widget.php:129
+#: assets/blocks.js:34
+msgid "Showcase"
+msgstr ""
+
+#: includes/class-admin.php:1179
+#: includes/class-admin.php:1570
+#: includes/class-admin.php:1887
 #: includes/class-elementor-widget.php:86
 #: assets/blocks.js:35
 msgid "3D carousel"
 msgstr ""
 
-#: includes/class-admin.php:1179
-#: includes/class-admin.php:1186
-#: includes/class-admin.php:1567
-#: includes/class-admin.php:1886
+#: includes/class-admin.php:1180
+#: includes/class-admin.php:1187
+#: includes/class-admin.php:1568
+#: includes/class-admin.php:1888
 #: includes/class-elementor-widget.php:87
-#: includes/class-elementor-widget.php:104
+#: includes/class-elementor-widget.php:126
 #: assets/blocks.js:36
-#: assets/blocks.js:88
+#: assets/blocks.js:89
 msgid "Featured + list"
 msgstr ""
 
-#: includes/class-admin.php:1180
-#: includes/class-admin.php:1188
-#: includes/class-admin.php:1887
+#: includes/class-admin.php:1181
+#: includes/class-admin.php:1189
+#: includes/class-admin.php:1889
 msgid "Row"
 msgstr ""
 
-#: includes/class-admin.php:1181
-#: includes/class-admin.php:1566
-#: includes/class-admin.php:1888
+#: includes/class-admin.php:1182
+#: includes/class-admin.php:1567
+#: includes/class-admin.php:1890
 #: includes/class-elementor-widget.php:89
 #: assets/blocks.js:38
 msgid "Grid"
 msgstr ""
 
-#: includes/class-admin.php:1184
-#: includes/class-admin.php:1882
-#: assets/blocks.js:88
+#: includes/class-admin.php:1185
+#: includes/class-admin.php:1884
+#: assets/blocks.js:89
 msgid "Automatic"
 msgstr ""
 
-#: includes/class-admin.php:1185
-#: assets/blocks.js:88
+#: includes/class-admin.php:1186
+#: assets/blocks.js:89
 msgid "Same as computers"
 msgstr ""
 
-#: includes/class-admin.php:1187
+#: includes/class-admin.php:1188
 msgid "Swipe"
 msgstr ""
 
-#: includes/class-admin.php:1196
+#: includes/class-admin.php:1197
 msgid "Defaults for every video section on your site. Each section can still pick its own layout."
 msgstr ""
 
-#: includes/class-admin.php:1201
+#: includes/class-admin.php:1202
 msgid "Church color"
 msgstr ""
 
-#: includes/class-admin.php:1206
-#: includes/class-admin.php:1208
+#: includes/class-admin.php:1207
+#: includes/class-admin.php:1209
 msgid "Your own color"
 msgstr ""
 
-#: includes/class-admin.php:1211
+#: includes/class-admin.php:1212
 msgid "Buttons, badges and the stripe behind the artwork."
 msgstr ""
 
-#: includes/class-admin.php:1214
+#: includes/class-admin.php:1215
 msgid "Style"
 msgstr ""
 
-#: includes/class-admin.php:1215
+#: includes/class-admin.php:1216
 msgid "Bold"
 msgstr ""
 
-#: includes/class-admin.php:1215
+#: includes/class-admin.php:1216
 msgid "Soft"
 msgstr ""
 
-#: includes/class-admin.php:1215
+#: includes/class-admin.php:1216
 msgid "Minimal"
 msgstr ""
 
-#: includes/class-admin.php:1216
+#: includes/class-admin.php:1217
 msgid "Bold: square corners and heavy capitals. Soft: rounded corners, normal letters. Minimal: quiet and light."
 msgstr ""
 
-#: includes/class-admin.php:1219
-#: includes/class-elementor-widget.php:213
-#: includes/class-elementor-widget.php:445
-#: includes/class-elementor-widget.php:536
-#: assets/blocks.js:89
-#: assets/blocks.js:123
-#: assets/blocks.js:175
+#: includes/class-admin.php:1220
+#: includes/class-elementor-widget.php:235
+#: includes/class-elementor-widget.php:469
+#: includes/class-elementor-widget.php:560
+#: assets/blocks.js:90
+#: assets/blocks.js:126
+#: assets/blocks.js:178
 msgid "Background"
 msgstr ""
 
-#: includes/class-admin.php:1220
-#: includes/class-admin.php:1621
+#: includes/class-admin.php:1221
+#: includes/class-admin.php:1623
 msgid "Dark"
 msgstr ""
 
-#: includes/class-admin.php:1220
-#: includes/class-admin.php:1621
+#: includes/class-admin.php:1221
+#: includes/class-admin.php:1623
 msgid "Light"
 msgstr ""
 
-#: includes/class-admin.php:1223
+#: includes/class-admin.php:1224
 msgid "Font"
 msgstr ""
 
-#: includes/class-admin.php:1224
-#: includes/class-admin.php:1838
+#: includes/class-admin.php:1225
+#: includes/class-admin.php:1840
 msgid "Built-in"
 msgstr ""
 
-#: includes/class-admin.php:1224
+#: includes/class-admin.php:1225
 msgid "Same as my website"
 msgstr ""
 
-#: includes/class-admin.php:1233
+#: includes/class-admin.php:1234
 msgid "Automatic: the newest series big, the rest as a list."
 msgstr ""
 
-#: includes/class-admin.php:1236
+#: includes/class-admin.php:1237
 msgid "Label over each series"
 msgstr ""
 
-#: includes/class-admin.php:1237
+#: includes/class-admin.php:1238
 msgid "The category's name"
 msgstr ""
 
-#: includes/class-admin.php:1238
+#: includes/class-admin.php:1239
 msgid "Leave empty to use each category's name."
 msgstr ""
 
-#: includes/class-admin.php:1241
+#: includes/class-admin.php:1242
 msgid "Badge on the newest"
 msgstr ""
 
-#: includes/class-admin.php:1243
+#: includes/class-admin.php:1244
 msgid "Leave empty for no badge."
 msgstr ""
 
 #. translators: %s: brand name
-#: includes/class-admin.php:1250
+#: includes/class-admin.php:1251
 #, php-format
 msgid "Show \"Powered by %s\" under the player"
 msgstr ""
 
-#: includes/class-admin.php:1254
+#: includes/class-admin.php:1255
 msgid "Included with your church's plan. Plans that remove it are on Faith Stream."
 msgstr ""
 
-#: includes/class-admin.php:1258
-#: includes/class-admin.php:1642
+#: includes/class-admin.php:1259
+#: includes/class-admin.php:1644
 msgid "Text sizes and colors"
 msgstr ""
 
-#: includes/class-admin.php:1260
+#: includes/class-admin.php:1261
 msgid "For every section on the site. Leave a box empty for the built-in look. Each Elementor widget can still change its own under Style."
 msgstr ""
 
-#: includes/class-admin.php:1265
-#: includes/class-admin.php:1274
-#: includes/class-admin.php:1647
+#: includes/class-admin.php:1266
+#: includes/class-admin.php:1275
+#: includes/class-admin.php:1649
 msgid "Preview"
 msgstr ""
 
-#: includes/class-admin.php:1266
+#: includes/class-admin.php:1267
 msgid "Preview with"
 msgstr ""
 
-#: includes/class-admin.php:1271
+#: includes/class-admin.php:1272
 msgid "Computer"
 msgstr ""
 
-#: includes/class-admin.php:1271
+#: includes/class-admin.php:1272
 msgid "Phone"
 msgstr ""
 
-#: includes/class-admin.php:1276
+#: includes/class-admin.php:1277
 msgid "The real section with your real videos, before you save. Nothing changes on the site until you press Save."
 msgstr ""
 
-#: includes/class-admin.php:1295
+#: includes/class-admin.php:1296
 msgid "Newest messages"
 msgstr ""
 
-#: includes/class-admin.php:1330
+#: includes/class-admin.php:1331
 msgid "What happens while and after someone watches."
 msgstr ""
 
-#: includes/class-admin.php:1333
+#: includes/class-admin.php:1334
 msgid "A next step after watching"
 msgstr ""
 
-#: includes/class-admin.php:1334
+#: includes/class-admin.php:1335
 msgid "Up to three buttons under the player and when a message ends: Plan a visit, I'm new, Prayer, Give, or any link. Each link carries which message led there (utm_source=faith-tv, utm_content=<video>), so your forms and follow-up can see it."
 msgstr ""
 
-#: includes/class-admin.php:1336
-#: includes/class-admin.php:1815
-#: includes/class-elementor-widget.php:279
+#: includes/class-admin.php:1337
+#: includes/class-admin.php:1817
+#: includes/class-elementor-widget.php:301
 msgid "Heading"
 msgstr ""
 
-#: includes/class-admin.php:1337
-#: includes/class-renderer.php:1041
-#: includes/class-renderer.php:1170
+#: includes/class-admin.php:1338
+#: includes/class-renderer.php:1178
+#: includes/class-renderer.php:1307
 msgid "Take a next step"
 msgstr ""
 
-#: includes/class-admin.php:1340
-#: includes/class-admin.php:1373
+#: includes/class-admin.php:1341
+#: includes/class-admin.php:1374
 msgid "Button"
 msgstr ""
 
-#: includes/class-admin.php:1340
-#: includes/class-admin.php:1373
+#: includes/class-admin.php:1341
+#: includes/class-admin.php:1374
 msgid "Goes to"
 msgstr ""
 
-#: includes/class-admin.php:1343
+#: includes/class-admin.php:1344
 msgid "Plan a visit"
 msgstr ""
 
-#: includes/class-admin.php:1343
+#: includes/class-admin.php:1344
 msgid "Prayer request"
 msgstr ""
 
-#: includes/class-admin.php:1343
+#: includes/class-admin.php:1344
 msgid "Give"
-msgstr ""
-
-#: includes/class-admin.php:1347
-#: includes/class-admin.php:1385
-msgid "Button words"
 msgstr ""
 
 #: includes/class-admin.php:1348
 #: includes/class-admin.php:1386
+msgid "Button words"
+msgstr ""
+
+#: includes/class-admin.php:1349
+#: includes/class-admin.php:1387
 msgid "Link"
 msgstr ""
 
-#: includes/class-admin.php:1354
+#: includes/class-admin.php:1355
 msgid "A button for one series"
 msgstr ""
 
-#: includes/class-admin.php:1355
+#: includes/class-admin.php:1356
 msgid "Shown first, only with that series. For example \"Sign up for the marriage retreat\" after the marriage series."
 msgstr ""
 
-#: includes/class-admin.php:1379
+#: includes/class-admin.php:1380
 msgid "- Pick a series -"
 msgstr ""
 
-#: includes/class-admin.php:1392
+#: includes/class-admin.php:1393
 msgid "While watching"
 msgstr ""
 
-#: includes/class-admin.php:1393
+#: includes/class-admin.php:1394
 msgid "Play the next episode after a short countdown, and suggest more at the end"
 msgstr ""
 
-#: includes/class-admin.php:1394
+#: includes/class-admin.php:1395
 msgid "Pick up where people left off (remembered on their own device, nothing is sent anywhere)"
 msgstr ""
 
-#: includes/class-admin.php:1395
+#: includes/class-admin.php:1396
 msgid "Show a Share button for each message"
 msgstr ""
 
-#: includes/class-admin.php:1397
+#: includes/class-admin.php:1398
 msgid "Counting plays"
 msgstr ""
 
-#: includes/class-admin.php:1398
+#: includes/class-admin.php:1399
 msgid "Count plays for the WordPress dashboard (no names, no addresses)"
 msgstr ""
 
-#: includes/class-admin.php:1400
+#: includes/class-admin.php:1401
 msgid "Also count them in Faith Stream's reports and Faith Central's \"who is watching\""
 msgstr ""
 
-#: includes/class-admin.php:1400
+#: includes/class-admin.php:1401
 msgid "Viewers stay anonymous. Faith Stream stores only a daily-scrambled form of the visitor's internet address."
 msgstr ""
 
-#: includes/class-admin.php:1402
+#: includes/class-admin.php:1403
 msgid "Email last week's numbers to the site admin every Monday"
 msgstr ""
 
-#: includes/class-admin.php:1404
+#: includes/class-admin.php:1405
 msgid "Follow-up"
 msgstr ""
 
-#: includes/class-admin.php:1405
+#: includes/class-admin.php:1406
 msgid "Show \"Remind me\" on the Sunday Live section"
 msgstr ""
 
-#: includes/class-admin.php:1405
+#: includes/class-admin.php:1406
 msgid "Visitors leave an email or mobile number; it goes straight to your follow-up system below. Texting needs their agreement, which the form asks for."
 msgstr ""
 
-#: includes/class-admin.php:1407
+#: includes/class-admin.php:1408
 msgid "Send sign-ups to (webhook address)"
 msgstr ""
 
-#: includes/class-admin.php:1409
+#: includes/class-admin.php:1410
 msgid "For example a GoHighLevel \"Inbound webhook\" workflow trigger, Zapier or Make."
 msgstr ""
 
-#: includes/class-admin.php:1412
+#: includes/class-admin.php:1413
 msgid "Texting agreement wording"
 msgstr ""
 
-#: includes/class-admin.php:1416
+#: includes/class-admin.php:1417
 msgid "When a new video appears, tell (webhook address, optional)"
 msgstr ""
 
-#: includes/class-admin.php:1418
+#: includes/class-admin.php:1419
 msgid "Sends the new video's title, picture and link, so a workflow can text or email \"New series: ...\"."
 msgstr ""
 
 #. translators: %d: number of sign-ups
-#: includes/class-admin.php:1424
+#: includes/class-admin.php:1425
 #, php-format
 msgid "%d sign-up could not be delivered yet; it is retried every hour for a day."
 msgid_plural "%d sign-ups could not be delivered yet; they are retried every hour for a day."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-admin.php:1439
-#: includes/class-blocks.php:198
+#: includes/class-admin.php:1440
+#: includes/class-blocks.php:202
 msgid "Sunday"
 msgstr ""
 
-#: includes/class-admin.php:1439
+#: includes/class-admin.php:1440
 msgid "Monday"
 msgstr ""
 
-#: includes/class-admin.php:1439
+#: includes/class-admin.php:1440
 msgid "Tuesday"
 msgstr ""
 
-#: includes/class-admin.php:1439
+#: includes/class-admin.php:1440
 msgid "Wednesday"
 msgstr ""
 
-#: includes/class-admin.php:1439
+#: includes/class-admin.php:1440
 msgid "Thursday"
 msgstr ""
 
-#: includes/class-admin.php:1439
+#: includes/class-admin.php:1440
 msgid "Friday"
 msgstr ""
 
-#: includes/class-admin.php:1439
+#: includes/class-admin.php:1440
 msgid "Saturday"
 msgstr ""
 
-#: includes/class-admin.php:1448
+#: includes/class-admin.php:1449
 msgid "The Sunday Live section counts down to the next service, switches to the live stream when it starts, and shows the replay afterward. Nobody has to edit the page on Sunday morning."
 msgstr ""
 
-#: includes/class-admin.php:1450
+#: includes/class-admin.php:1451
 msgid "Right now:"
 msgstr ""
 
-#: includes/class-admin.php:1453
+#: includes/class-admin.php:1454
 msgid "live."
 msgstr ""
 
 #. translators: %s: day and time
-#: includes/class-admin.php:1456
+#: includes/class-admin.php:1457
 #, php-format
 msgid "next service %s."
 msgstr ""
 
-#: includes/class-admin.php:1458
+#: includes/class-admin.php:1459
 msgid "no service times yet."
 msgstr ""
 
 #. translators: %s: video title
-#: includes/class-admin.php:1462
+#: includes/class-admin.php:1463
 #, php-format
 msgid "The replay shown: %s."
 msgstr ""
 
-#: includes/class-admin.php:1468
+#: includes/class-admin.php:1469
 msgid "Service times"
 msgstr ""
 
-#: includes/class-admin.php:1474
+#: includes/class-admin.php:1475
 msgid "Day"
 msgstr ""
 
-#: includes/class-admin.php:1475
+#: includes/class-admin.php:1476
 msgid "- Day -"
 msgstr ""
 
-#: includes/class-admin.php:1481
+#: includes/class-admin.php:1482
 msgid "Time"
 msgstr ""
 
-#: includes/class-admin.php:1487
+#: includes/class-admin.php:1488
 msgid "A service lasts about"
 msgstr ""
 
 #. translators: %s: time zone
-#: includes/class-admin.php:1493
+#: includes/class-admin.php:1494
 #, php-format
 msgid "Times are in your site's time zone (%s, under Settings > General)."
 msgstr ""
 
-#: includes/class-admin.php:1499
+#: includes/class-admin.php:1500
 msgid "Which Faith Stream channel"
 msgstr ""
 
-#: includes/class-admin.php:1501
+#: includes/class-admin.php:1502
 msgid "Whichever channel is live"
 msgstr ""
 
-#: includes/class-admin.php:1506
+#: includes/class-admin.php:1507
 msgid "Faith Stream tells the site when the stream starts, and the replay appears when the recording is ready."
 msgstr ""
 
-#: includes/class-admin.php:1508
+#: includes/class-admin.php:1509
 msgid "Your live stream link"
 msgstr ""
 
-#: includes/class-admin.php:1510
+#: includes/class-admin.php:1511
 msgid "A YouTube live link (youtube.com/channel/UC.../live works every week), a Vimeo event, or the embed address from Boxcast, Resi, Church Online or similar. It shows during service times."
 msgstr ""
 
-#: includes/class-admin.php:1514
+#: includes/class-admin.php:1515
 msgid "Count people watching online"
 msgstr ""
 
-#: includes/class-admin.php:1515
+#: includes/class-admin.php:1516
 msgid "Let people watching the live service on the website be counted present"
 msgstr ""
 
-#: includes/class-admin.php:1515
+#: includes/class-admin.php:1516
 msgid "They sign in once with their church account (or email), and after the minutes set in Faith Stream they are checked in on Faith Connections, like on the Faith Stream app. Needs Faith Connections turned on in Faith Stream, a live channel that counts for attendance, and this website added in Faith Stream: Settings > Website & media."
 msgstr ""
 
-#: includes/class-admin.php:1518
+#: includes/class-admin.php:1519
 msgid "A \"We're live\" bar on every page"
 msgstr ""
 
-#: includes/class-admin.php:1519
+#: includes/class-admin.php:1520
 msgid "Show a slim bar at the top of every page while the service is live"
 msgstr ""
 
-#: includes/class-admin.php:1521
+#: includes/class-admin.php:1522
 msgid "The bar takes people to"
 msgstr ""
 
-#: includes/class-admin.php:1523
+#: includes/class-admin.php:1524
 msgid "Empty: your Watch page, or the stream opens right where they are."
 msgstr ""
 
-#: includes/class-admin.php:1528
+#: includes/class-admin.php:1529
 msgid "Put it on a page"
 msgstr ""
 
-#: includes/class-admin.php:1529
+#: includes/class-admin.php:1530
 msgid "Elementor: the \"Sunday Live\" widget. Block editor: the \"Sunday Live\" block. Anywhere else:"
 msgstr ""
 
-#: includes/class-admin.php:1565
+#: includes/class-admin.php:1566
 #: includes/class-elementor-widget.php:88
-#: includes/class-elementor-widget.php:106
+#: includes/class-elementor-widget.php:128
 #: assets/blocks.js:37
-#: assets/blocks.js:88
+#: assets/blocks.js:89
 msgid "Sliding row"
 msgstr ""
 
-#: includes/class-admin.php:1579
+#: includes/class-admin.php:1571
+#: includes/class-admin.php:1891
+msgid "Faith Stories"
+msgstr ""
+
+#: includes/class-admin.php:1581
 msgid "Embed on another website"
 msgstr ""
 
-#: includes/class-admin.php:1580
+#: includes/class-admin.php:1582
 msgid "Put a video section on any website that accepts HTML: Faith Central, a landing page, a partner church's site. It stays up to date by itself. Pick what to show, then copy the code."
 msgstr ""
 
-#: includes/class-admin.php:1584
+#: includes/class-admin.php:1586
 msgid "Kind"
 msgstr ""
 
-#: includes/class-admin.php:1585
+#: includes/class-admin.php:1587
 msgid "A category"
 msgstr ""
 
-#: includes/class-admin.php:1585
+#: includes/class-admin.php:1587
 msgid "One video"
 msgstr ""
 
-#: includes/class-admin.php:1585
-#: includes/class-admin.php:1791
-#: includes/class-admin.php:1889
+#: includes/class-admin.php:1587
+#: includes/class-admin.php:1793
+#: includes/class-admin.php:1892
 msgid "Sermon library"
 msgstr ""
 
-#: includes/class-admin.php:1588
-#: assets/blocks.js:81
+#: includes/class-admin.php:1590
+#: assets/blocks.js:82
 msgid "What to show"
 msgstr ""
 
 #. translators: %s: row name
-#: includes/class-admin.php:1597
+#: includes/class-admin.php:1599
 #, php-format
 msgid "All of %s"
 msgstr ""
 
-#: includes/class-admin.php:1611
+#: includes/class-admin.php:1613
 msgid "Video ID"
 msgstr ""
 
-#: includes/class-admin.php:1613
+#: includes/class-admin.php:1615
 msgid "The last part of the video's address on your channel."
 msgstr ""
 
-#: includes/class-admin.php:1616
+#: includes/class-admin.php:1618
 #: includes/class-elementor-widget.php:81
-#: assets/blocks.js:87
+#: assets/blocks.js:88
 msgid "Layout"
 msgstr ""
 
-#: includes/class-admin.php:1620
-#: includes/class-elementor-widget.php:261
+#: includes/class-admin.php:1622
+#: includes/class-elementor-widget.php:283
 msgid "Colors"
 msgstr ""
 
-#: includes/class-admin.php:1622
+#: includes/class-admin.php:1624
 msgid "See-through background (uses the other website's background)"
 msgstr ""
 
-#: includes/class-admin.php:1625
-#: includes/class-elementor-widget.php:163
-#: includes/class-elementor-widget.php:423
-#: includes/class-elementor-widget.php:514
-#: assets/blocks.js:90
-#: assets/blocks.js:120
-#: assets/blocks.js:173
+#: includes/class-admin.php:1627
+#: includes/class-elementor-widget.php:185
+#: includes/class-elementor-widget.php:447
+#: includes/class-elementor-widget.php:538
+#: assets/blocks.js:91
+#: assets/blocks.js:123
+#: assets/blocks.js:176
 msgid "Heading (optional)"
 msgstr ""
 
-#: includes/class-admin.php:1626
-#: includes/class-elementor-widget.php:165
+#: includes/class-admin.php:1628
+#: includes/class-elementor-widget.php:187
 msgid "Our series"
 msgstr ""
 
-#: includes/class-admin.php:1629
-#: assets/blocks.js:91
-#: assets/blocks.js:121
-#: assets/blocks.js:174
+#: includes/class-admin.php:1631
+#: assets/blocks.js:92
+#: assets/blocks.js:124
+#: assets/blocks.js:177
 msgid "Small line above it (optional)"
 msgstr ""
 
-#: includes/class-admin.php:1630
-#: includes/class-elementor-widget.php:156
+#: includes/class-admin.php:1632
+#: includes/class-elementor-widget.php:178
 msgid "New every week"
 msgstr ""
 
-#: includes/class-admin.php:1633
-#: includes/class-elementor-widget.php:143
+#: includes/class-admin.php:1635
+#: includes/class-elementor-widget.php:165
 msgid "How many to show"
 msgstr ""
 
-#: includes/class-admin.php:1635
+#: includes/class-admin.php:1637
 msgid "0 shows all of them."
 msgstr ""
 
-#: includes/class-admin.php:1638
-#: includes/class-elementor-widget.php:130
+#: includes/class-admin.php:1640
+#: includes/class-elementor-widget.php:152
 msgid "When someone clicks"
 msgstr ""
 
-#: includes/class-admin.php:1639
+#: includes/class-admin.php:1641
 msgid "Play inside the embed"
 msgstr ""
 
-#: includes/class-admin.php:1639
+#: includes/class-admin.php:1641
 msgid "Open your channel"
 msgstr ""
 
-#: includes/class-admin.php:1647
+#: includes/class-admin.php:1649
 msgid "Open in a new tab"
 msgstr ""
 
-#: includes/class-admin.php:1648
+#: includes/class-admin.php:1650
 msgid "Embed preview"
 msgstr ""
 
-#: includes/class-admin.php:1650
+#: includes/class-admin.php:1652
 msgid "Embed code"
 msgstr ""
 
-#: includes/class-admin.php:1652
+#: includes/class-admin.php:1654
 msgid "Copy embed code"
 msgstr ""
 
-#: includes/class-admin.php:1653
+#: includes/class-admin.php:1655
 msgid "Paste it where the other website lets you add HTML or an \"embed\" block. The second line lets the frame grow to fit; if a site only allows the first line, it still works at a fixed height."
 msgstr ""
 
-#: includes/class-admin.php:1676
+#: includes/class-admin.php:1678
 msgid "Whether the video sections on your site are working, and where they are."
 msgstr ""
 
-#: includes/class-admin.php:1679
+#: includes/class-admin.php:1681
 msgid "Not answering"
 msgstr ""
 
-#: includes/class-admin.php:1680
+#: includes/class-admin.php:1682
 msgid "since the last good check of your channel"
 msgstr ""
 
 #. translators: %d: sections with a problem
-#: includes/class-admin.php:1688
+#: includes/class-admin.php:1690
 #, php-format
 msgid "video sections, %d needs attention"
 msgid_plural "video sections, %d need attention"
@@ -1557,12 +1566,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: sections with a problem
-#: includes/class-admin.php:1688
+#: includes/class-admin.php:1690
 msgid "video sections on your site, all working"
 msgstr ""
 
 #. translators: %d: failed plays
-#: includes/class-admin.php:1697
+#: includes/class-admin.php:1699
 #, php-format
 msgid "plays this week, %d failed to start"
 msgid_plural "plays this week, %d failed to start"
@@ -1570,196 +1579,196 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: failed plays
-#: includes/class-admin.php:1697
+#: includes/class-admin.php:1699
 msgid "plays this week"
 msgstr ""
 
-#: includes/class-admin.php:1705
+#: includes/class-admin.php:1707
 msgid "Where it's used"
 msgstr ""
 
-#: includes/class-admin.php:1707
+#: includes/class-admin.php:1709
 msgid "Check all pages now"
 msgstr ""
 
-#: includes/class-admin.php:1712
+#: includes/class-admin.php:1714
 msgid "No page has a video section yet."
 msgstr ""
 
-#: includes/class-admin.php:1715
+#: includes/class-admin.php:1717
 msgid "Page"
 msgstr ""
 
-#: includes/class-admin.php:1715
+#: includes/class-admin.php:1717
 msgid "Section"
 msgstr ""
 
-#: includes/class-admin.php:1715
+#: includes/class-admin.php:1717
 msgid "Shows"
 msgstr ""
 
-#: includes/class-admin.php:1715
+#: includes/class-admin.php:1717
 msgid "Status"
 msgstr ""
 
-#: includes/class-admin.php:1719
+#: includes/class-admin.php:1721
 msgid "(no title)"
 msgstr ""
 
-#: includes/class-admin.php:1722
+#: includes/class-admin.php:1724
 msgid "Edit"
 msgstr ""
 
 #. translators: 1: start date, 2: end date, 3: what shows otherwise
-#: includes/class-admin.php:1732
+#: includes/class-admin.php:1734
 #, php-format
 msgid "Dated: %1$s to %2$s; otherwise %3$s"
 msgstr ""
 
 #. translators: 1: start date, 2: end date, 3: what shows otherwise
-#: includes/class-admin.php:1732
+#: includes/class-admin.php:1734
 msgid "nothing"
 msgstr ""
 
-#: includes/class-admin.php:1737
+#: includes/class-admin.php:1739
 msgid "Working"
 msgstr ""
 
 #. translators: %s: how long ago
-#: includes/class-admin.php:1745
+#: includes/class-admin.php:1747
 #, php-format
 msgid "Checked %s ago. Pages are checked every hour in the background."
 msgstr ""
 
-#: includes/class-admin.php:1753
+#: includes/class-admin.php:1755
 msgid "Emails and caches"
 msgstr ""
 
-#: includes/class-admin.php:1756
+#: includes/class-admin.php:1758
 msgid "Email the site admin if videos stop showing (at most once a day)"
 msgstr ""
 
 #. translators: 1: how long ago, 2: cache names
-#: includes/class-admin.php:1763
+#: includes/class-admin.php:1765
 #, php-format
 msgid "Page caches last cleared %1$s ago (%2$s). This happens by itself when your channel changes."
 msgstr ""
 
 #. translators: 1: how long ago, 2: cache names
-#: includes/class-admin.php:1763
+#: includes/class-admin.php:1765
 msgid "no cache plugin found"
 msgstr ""
 
-#: includes/class-admin.php:1765
+#: includes/class-admin.php:1767
 msgid "Page caches are cleared by themselves when your channel changes."
 msgstr ""
 
-#: includes/class-admin.php:1769
+#: includes/class-admin.php:1771
 msgid "Clear page caches now"
 msgstr ""
 
-#: includes/class-admin.php:1772
+#: includes/class-admin.php:1774
 msgid "For support"
 msgstr ""
 
-#: includes/class-admin.php:1773
+#: includes/class-admin.php:1775
 msgid "Everything support needs, in one paste. It has no passwords or visitor details."
 msgstr ""
 
-#: includes/class-admin.php:1775
+#: includes/class-admin.php:1777
 msgid "Copy diagnostics"
 msgstr ""
 
-#: includes/class-admin.php:1776
+#: includes/class-admin.php:1778
 msgid "WordPress Site Health"
 msgstr ""
 
-#: includes/class-admin.php:1785
+#: includes/class-admin.php:1787
 msgid "Block"
 msgstr ""
 
-#: includes/class-admin.php:1792
+#: includes/class-admin.php:1794
 msgid "Whole channel"
 msgstr ""
 
-#: includes/class-admin.php:1816
-#: includes/class-elementor-widget.php:280
+#: includes/class-admin.php:1818
+#: includes/class-elementor-widget.php:302
 msgid "Small line above the heading"
 msgstr ""
 
-#: includes/class-admin.php:1817
-#: includes/class-elementor-widget.php:281
+#: includes/class-admin.php:1819
+#: includes/class-elementor-widget.php:303
 msgid "Big series title"
 msgstr ""
 
-#: includes/class-admin.php:1818
-#: includes/class-elementor-widget.php:282
+#: includes/class-admin.php:1820
+#: includes/class-elementor-widget.php:304
 msgid "Series names on cards"
 msgstr ""
 
-#: includes/class-admin.php:1819
-#: includes/class-elementor-widget.php:283
+#: includes/class-admin.php:1821
+#: includes/class-elementor-widget.php:305
 msgid "Descriptions"
 msgstr ""
 
-#: includes/class-admin.php:1820
-#: includes/class-elementor-widget.php:284
+#: includes/class-admin.php:1822
+#: includes/class-elementor-widget.php:306
 msgid "Episode counts and labels"
 msgstr ""
 
-#: includes/class-admin.php:1824
+#: includes/class-admin.php:1826
 msgid "Words"
 msgstr ""
 
-#: includes/class-admin.php:1824
+#: includes/class-admin.php:1826
 msgid "Size"
 msgstr ""
 
-#: includes/class-admin.php:1824
-#: includes/class-elementor-widget.php:297
+#: includes/class-admin.php:1826
+#: includes/class-elementor-widget.php:319
 msgid "Color"
 msgstr ""
 
-#: includes/class-admin.php:1835
+#: includes/class-admin.php:1837
 msgid "size"
 msgstr ""
 
-#: includes/class-admin.php:1837
+#: includes/class-admin.php:1839
 msgid "color picker"
 msgstr ""
 
-#: includes/class-admin.php:1838
+#: includes/class-admin.php:1840
 msgid "color"
 msgstr ""
 
-#: includes/class-admin.php:1858
+#: includes/class-admin.php:1860
 msgid "Refresh from your channel"
 msgstr ""
 
-#: includes/class-admin.php:1866
-#: includes/class-renderer.php:1229
+#: includes/class-admin.php:1868
+#: includes/class-renderer.php:1366
 msgid "Powered by"
 msgstr ""
 
-#: includes/class-admin.php:1866
+#: includes/class-admin.php:1868
 msgid "Help"
 msgstr ""
 
-#: includes/class-admin.php:1872
+#: includes/class-admin.php:1874
 msgid "Gideo channel"
 msgstr ""
 
-#: includes/class-admin.php:1877
+#: includes/class-admin.php:1879
 #: includes/class-manual.php:152
 msgid "Series you built"
 msgstr ""
 
-#: includes/class-admin.php:1883
+#: includes/class-admin.php:1885
 msgid "Same"
 msgstr ""
 
 #. translators: %d: number of series
-#: includes/class-admin.php:1897
+#: includes/class-admin.php:1900
 #, php-format
 msgid "%d series inside"
 msgid_plural "%d series inside"
@@ -1767,32 +1776,32 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of videos
-#: includes/class-admin.php:1900
+#: includes/class-admin.php:1903
 #, php-format
 msgid "%d video"
 msgid_plural "%d videos"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-blocks.php:198
-#: includes/class-channel.php:671
-#: includes/class-renderer.php:836
-#: includes/class-renderer.php:860
-#: includes/class-renderer.php:1210
+#: includes/class-blocks.php:202
+#: includes/class-channel.php:703
+#: includes/class-renderer.php:973
+#: includes/class-renderer.php:997
+#: includes/class-renderer.php:1347
 msgid "Watch live"
 msgstr ""
 
-#: includes/class-blocks.php:200
+#: includes/class-blocks.php:204
 #: includes/class-catalog.php:576
 msgid "Latest messages"
 msgstr ""
 
-#: includes/class-blocks.php:204
-#: includes/class-renderer.php:956
+#: includes/class-blocks.php:208
+#: includes/class-renderer.php:1093
 msgid "Find a message"
 msgstr ""
 
-#: includes/class-blocks.php:210
+#: includes/class-blocks.php:214
 msgid "Watch"
 msgstr ""
 
@@ -1801,7 +1810,7 @@ msgid "Your video platform is not answering right now."
 msgstr ""
 
 #: includes/class-catalog.php:99
-#: includes/class-channel.php:289
+#: includes/class-channel.php:299
 msgid "No church is connected yet. Go to Faith Stream > Church in the WordPress admin."
 msgstr ""
 
@@ -1812,7 +1821,7 @@ msgstr ""
 
 #: includes/class-catalog.php:195
 #: includes/class-health.php:249
-#: includes/class-renderer.php:210
+#: includes/class-renderer.php:214
 msgid "This category has nothing published yet."
 msgstr ""
 
@@ -1833,7 +1842,7 @@ msgid "Pick a category."
 msgstr ""
 
 #: includes/class-catalog.php:577
-#: includes/class-channel.php:630
+#: includes/class-channel.php:662
 msgid "Featured"
 msgstr ""
 
@@ -1848,85 +1857,93 @@ msgstr ""
 msgid "No category on your channel is named \"%s\"."
 msgstr ""
 
-#: includes/class-channel.php:313
-#: includes/class-renderer.php:1291
+#: includes/class-channel.php:323
+#: includes/class-renderer.php:1428
 msgid "Sample videos."
 msgstr ""
 
-#: includes/class-channel.php:313
-#: includes/class-renderer.php:1292
+#: includes/class-channel.php:323
+#: includes/class-renderer.php:1429
 msgid "Only people who can edit the site see this section. Connect your church under Faith Stream > Church to show your own videos."
 msgstr ""
 
-#: includes/class-channel.php:316
+#: includes/class-channel.php:326
 msgid "Tip: choose this page as your Watch page (Faith Stream > Channel page) for tidy addresses like /watch/series/name/ and a page for every message. Only people who can edit the site see this note."
 msgstr ""
 
-#: includes/class-channel.php:338
-#: includes/class-channel.php:339
+#: includes/class-channel.php:348
+#: includes/class-channel.php:349
 msgid "Search videos and series"
 msgstr ""
 
-#: includes/class-channel.php:342
+#: includes/class-channel.php:352
 msgid "Menu"
 msgstr ""
 
-#: includes/class-channel.php:387
+#: includes/class-channel.php:397
 msgid "Home"
 msgstr ""
 
-#: includes/class-channel.php:440
-#: includes/class-channel.php:660
-#: includes/class-channel.php:1109
-#: includes/class-renderer.php:842
-#: includes/class-renderer.php:1208
+#: includes/class-channel.php:450
+#: includes/class-channel.php:692
+#: includes/class-channel.php:1145
+#: includes/class-renderer.php:979
+#: includes/class-renderer.php:1345
 msgid "Live"
 msgstr ""
 
-#: includes/class-channel.php:583
-#: includes/class-channel.php:778
+#: includes/class-channel.php:615
+#: includes/class-channel.php:814
 msgid "Nothing here yet"
 msgstr ""
 
-#: includes/class-channel.php:583
+#: includes/class-channel.php:615
 msgid "Messages and series show up here as soon as they are published."
 msgstr ""
 
-#: includes/class-channel.php:630
-#: includes/class-channel.php:636
+#: includes/class-channel.php:662
+#: includes/class-channel.php:668
 msgid "Latest message"
 msgstr ""
 
-#: includes/class-channel.php:643
-#: includes/class-renderer.php:560
-#: includes/class-renderer.php:669
-#: includes/class-renderer.php:1222
+#: includes/class-channel.php:675
+#: includes/class-renderer.php:575
+#: includes/class-renderer.php:806
+#: includes/class-renderer.php:1359
 #: includes/class-watch.php:211
 msgid "Watch now"
 msgstr ""
 
-#: includes/class-channel.php:643
-#: includes/class-renderer.php:1187
+#: includes/class-channel.php:675
+#: includes/class-renderer.php:1324
 msgid "Play"
 msgstr ""
 
-#: includes/class-channel.php:655
-#: includes/class-renderer.php:846
-#: includes/class-renderer.php:1209
+#: includes/class-channel.php:687
+#: includes/class-renderer.php:983
+#: includes/class-renderer.php:1346
 msgid "Live now"
 msgstr ""
 
 #. translators: %d: number of people
-#: includes/class-channel.php:666
-#: includes/class-channel.php:1116
-#: includes/class-renderer.php:1220
+#: includes/class-channel.php:698
+#: includes/class-channel.php:1152
+#: includes/class-renderer.php:1357
 #, php-format
 msgid "%d watching"
 msgstr ""
 
+#. translators: %s: number of stories (testimony videos)
+#: includes/class-channel.php:760
+#, php-format
+msgid "%s story"
+msgid_plural "%s stories"
+msgstr[0] ""
+msgstr[1] ""
+
 #. translators: %s: number of videos
-#: includes/class-channel.php:727
-#: includes/class-channel.php:1173
+#: includes/class-channel.php:763
+#: includes/class-channel.php:1209
 #, php-format
 msgid "%s video"
 msgid_plural "%s videos"
@@ -1934,164 +1951,171 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: number of series
-#: includes/class-channel.php:730
-#: includes/class-channel.php:1175
+#: includes/class-channel.php:766
+#: includes/class-channel.php:1211
 #, php-format
 msgid "%s series"
 msgid_plural "%s series"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-channel.php:736
+#: includes/class-channel.php:772
 msgid "Play from the start"
 msgstr ""
 
-#: includes/class-channel.php:778
+#: includes/class-channel.php:814
 msgid "Videos filed here show up as soon as they are published."
 msgstr ""
 
-#: includes/class-channel.php:1016
-#: includes/class-renderer.php:1199
+#: includes/class-channel.php:1052
+#: includes/class-renderer.php:1336
 #: includes/class-watch.php:213
 msgid "Share"
 msgstr ""
 
 #. translators: %s: series name
-#: includes/class-channel.php:1037
+#: includes/class-channel.php:1073
 #: includes/class-watch.php:230
 #, php-format
 msgid "More from %s"
 msgstr ""
 
-#: includes/class-channel.php:1044
+#: includes/class-channel.php:1080
 msgid "You may also like"
 msgstr ""
 
 #. translators: %s: video title
-#: includes/class-channel.php:1064
+#: includes/class-channel.php:1100
 #, php-format
 msgid "Play %s"
 msgstr ""
 
-#: includes/class-channel.php:1092
+#: includes/class-channel.php:1128
 msgid "We are not live right now"
 msgstr ""
 
 #. translators: %s: day and time
 #. translators: %s: day and time, like "Sunday 10:30 AM"
-#: includes/class-channel.php:1097
-#: includes/class-renderer.php:854
-#: includes/class-renderer.php:1216
+#: includes/class-channel.php:1133
+#: includes/class-renderer.php:991
+#: includes/class-renderer.php:1353
 #, php-format
 msgid "Next service: %s"
 msgstr ""
 
-#: includes/class-channel.php:1124
-#: includes/class-renderer.php:864
-#: includes/class-renderer.php:1230
+#: includes/class-channel.php:1160
+#: includes/class-renderer.php:1001
+#: includes/class-renderer.php:1367
 msgid "Open the chat"
 msgstr ""
 
-#: includes/class-channel.php:1130
-#: includes/class-renderer.php:836
-#: includes/class-renderer.php:860
-#: includes/class-renderer.php:1212
+#: includes/class-channel.php:1166
+#: includes/class-renderer.php:973
+#: includes/class-renderer.php:997
+#: includes/class-renderer.php:1349
 msgid "Watch the replay"
 msgstr ""
 
 #. translators: %s: search words
-#: includes/class-channel.php:1164
-#: includes/class-channel.php:1202
+#: includes/class-channel.php:1200
+#: includes/class-channel.php:1238
 #, php-format
 msgid "Results for \"%s\""
 msgstr ""
 
-#: includes/class-channel.php:1170
+#: includes/class-channel.php:1206
 msgid "Type at least two letters."
 msgstr ""
 
-#: includes/class-channel.php:1198
+#: includes/class-channel.php:1234
 msgid "Nothing matched"
 msgstr ""
 
-#: includes/class-channel.php:1198
+#: includes/class-channel.php:1234
 msgid "Try a series name, a speaker or a word from the title."
 msgstr ""
 
 #. translators: %s: row name
-#: includes/class-channel.php:1260
+#: includes/class-channel.php:1296
 #, php-format
 msgid "See all of %s"
 msgstr ""
 
 #. translators: %s: row name
-#: includes/class-channel.php:1260
+#: includes/class-channel.php:1296
 msgid "See all"
 msgstr ""
 
 #. translators: %s: row name
-#: includes/class-channel.php:1263
+#: includes/class-channel.php:1299
 #, php-format
 msgid "Scroll %s back"
 msgstr ""
 
 #. translators: %s: row name
-#: includes/class-channel.php:1268
+#: includes/class-channel.php:1304
 #, php-format
 msgid "Scroll %s forward"
 msgstr ""
 
 #. translators: 1: series name, 2: number of videos
-#: includes/class-channel.php:1276
+#: includes/class-channel.php:1312
 #, php-format
 msgid "%1$s, %2$s video"
 msgid_plural "%1$s, %2$s videos"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-channel.php:1294
-#: includes/class-renderer.php:1186
+#: includes/class-channel.php:1330
+#: includes/class-renderer.php:1323
 msgid "Now playing"
 msgstr ""
 
-#: includes/class-channel.php:1319
+#. translators: %s: the story's title
+#: includes/class-channel.php:1343
+#: includes/class-renderer.php:717
+#, php-format
+msgid "Watch their story: %s"
+msgstr ""
+
+#: includes/class-channel.php:1368
 msgid "We couldn't find that"
 msgstr ""
 
-#: includes/class-channel.php:1319
+#: includes/class-channel.php:1368
 msgid "It may have been renamed or taken down."
 msgstr ""
 
-#: includes/class-channel.php:1319
+#: includes/class-channel.php:1368
 msgid "Back to the channel"
 msgstr ""
 
-#: includes/class-channel.php:1320
+#: includes/class-channel.php:1369
 msgid "Not found"
 msgstr ""
 
-#: includes/class-channel.php:1329
+#: includes/class-channel.php:1378
 msgid "Our videos aren't loading right now"
 msgstr ""
 
-#: includes/class-channel.php:1329
+#: includes/class-channel.php:1378
 msgid "Please try again in a few minutes."
 msgstr ""
 
 #. translators: 1: hours, 2: minutes (a video's length, like 1h 12m)
-#: includes/class-channel.php:1357
+#: includes/class-channel.php:1406
 #, php-format
 msgid "%1$dh %2$dm"
 msgstr ""
 
 #. translators: %d: hours
-#: includes/class-channel.php:1357
+#: includes/class-channel.php:1406
 #, php-format
 msgid "%dh"
 msgstr ""
 
 #. translators: %d: minutes
-#: includes/class-channel.php:1357
+#: includes/class-channel.php:1406
 #, php-format
 msgid "%dm"
 msgstr ""
@@ -2184,7 +2208,7 @@ msgid "That is no longer on your channel."
 msgstr ""
 
 #: includes/class-elementor-widget.php:51
-#: assets/blocks.js:82
+#: assets/blocks.js:83
 msgid "Category"
 msgstr ""
 
@@ -2205,8 +2229,8 @@ msgid "For a blog post or landing page: one message with a big play button."
 msgstr ""
 
 #: includes/class-elementor-widget.php:84
-#: includes/class-elementor-widget.php:101
-#: includes/class-elementor-widget.php:216
+#: includes/class-elementor-widget.php:123
+#: includes/class-elementor-widget.php:238
 msgid "Site default (Faith Stream > Look & feel)"
 msgstr ""
 
@@ -2214,222 +2238,244 @@ msgstr ""
 msgid "Showcase (big featured series that rotates)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:98
-#: assets/blocks.js:88
-msgid "Phone layout"
+#: includes/class-elementor-widget.php:90
+msgid "Faith Stories (a quote first, for testimony videos)"
+msgstr ""
+
+#: includes/class-elementor-widget.php:99
+#: assets/blocks.js:93
+msgid "Second button (optional)"
+msgstr ""
+
+#: includes/class-elementor-widget.php:101
+msgid "Share your story"
 msgstr ""
 
 #: includes/class-elementor-widget.php:102
-msgid "Automatic (best for phones)"
-msgstr ""
-
-#: includes/class-elementor-widget.php:103
-msgid "Same as desktop"
-msgstr ""
-
-#: includes/class-elementor-widget.php:105
-msgid "Swipe carousel"
+msgid "Shown beside \"Watch their story\", for example a link to a form where people can tell you their own story."
 msgstr ""
 
 #: includes/class-elementor-widget.php:110
+#: assets/blocks.js:94
+msgid "Second button link"
+msgstr ""
+
+#: includes/class-elementor-widget.php:120
+#: assets/blocks.js:89
+msgid "Phone layout"
+msgstr ""
+
+#: includes/class-elementor-widget.php:124
+msgid "Automatic (best for phones)"
+msgstr ""
+
+#: includes/class-elementor-widget.php:125
+msgid "Same as desktop"
+msgstr ""
+
+#: includes/class-elementor-widget.php:127
+msgid "Swipe carousel"
+msgstr ""
+
+#: includes/class-elementor-widget.php:132
 msgid "Automatic: the newest one big, the rest as a list."
 msgstr ""
 
-#: includes/class-elementor-widget.php:117
+#: includes/class-elementor-widget.php:139
 msgid "Rotate every (seconds)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:122
+#: includes/class-elementor-widget.php:144
 msgid "0 turns rotation off. It always pauses while someone points at it."
 msgstr ""
 
-#: includes/class-elementor-widget.php:133
+#: includes/class-elementor-widget.php:155
 msgid "Watch here on this page"
 msgstr ""
 
-#: includes/class-elementor-widget.php:134
+#: includes/class-elementor-widget.php:156
 msgid "Open it on your channel in a new tab"
 msgstr ""
 
-#: includes/class-elementor-widget.php:147
+#: includes/class-elementor-widget.php:169
 msgid "0 shows all of them, in your channel's order."
 msgstr ""
 
-#: includes/class-elementor-widget.php:154
+#: includes/class-elementor-widget.php:176
 msgid "Small red line above the heading (optional)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:172
+#: includes/class-elementor-widget.php:194
 msgid "Label over each featured series"
 msgstr ""
 
-#: includes/class-elementor-widget.php:174
+#: includes/class-elementor-widget.php:196
 msgid "Leave empty for the site default (Faith Stream > Look & feel) or the category name."
 msgstr ""
 
-#: includes/class-elementor-widget.php:182
+#: includes/class-elementor-widget.php:204
 msgid "Hide the \"New\" badge"
 msgstr ""
 
-#: includes/class-elementor-widget.php:192
+#: includes/class-elementor-widget.php:214
 msgid "Badge text"
 msgstr ""
 
-#: includes/class-elementor-widget.php:195
-#: includes/class-elementor-widget.php:448
-#: includes/class-elementor-widget.php:539
-#: includes/class-elementor-widget.php:624
-#: assets/blocks.js:43
-#: assets/blocks.js:87
+#: includes/class-elementor-widget.php:217
+#: includes/class-elementor-widget.php:472
+#: includes/class-elementor-widget.php:563
+#: includes/class-elementor-widget.php:648
+#: assets/blocks.js:44
 #: assets/blocks.js:88
-#: assets/blocks.js:147
+#: assets/blocks.js:89
+#: assets/blocks.js:150
 msgid "Site default"
 msgstr ""
 
-#: includes/class-elementor-widget.php:203
+#: includes/class-elementor-widget.php:225
 msgid "Show descriptions on cards"
 msgstr ""
 
-#: includes/class-elementor-widget.php:217
-#: includes/class-elementor-widget.php:449
-#: includes/class-elementor-widget.php:540
-#: assets/blocks.js:44
+#: includes/class-elementor-widget.php:239
+#: includes/class-elementor-widget.php:473
+#: includes/class-elementor-widget.php:564
+#: assets/blocks.js:45
 msgid "Dark section (light text)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:218
-#: includes/class-elementor-widget.php:450
-#: includes/class-elementor-widget.php:541
-#: assets/blocks.js:45
+#: includes/class-elementor-widget.php:240
+#: includes/class-elementor-widget.php:474
+#: includes/class-elementor-widget.php:565
+#: assets/blocks.js:46
 msgid "Light section (dark text)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:228
-#: assets/blocks.js:95
+#: includes/class-elementor-widget.php:250
+#: assets/blocks.js:98
 msgid "Schedule (optional)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:233
-#: assets/blocks.js:97
+#: includes/class-elementor-widget.php:255
+#: assets/blocks.js:100
 msgid "Show from"
 msgstr ""
 
-#: includes/class-elementor-widget.php:236
+#: includes/class-elementor-widget.php:258
 msgid "Like a series until Easter: pick the dates, and what to show the rest of the time. Your site's time zone."
 msgstr ""
 
-#: includes/class-elementor-widget.php:242
-#: assets/blocks.js:98
+#: includes/class-elementor-widget.php:264
+#: assets/blocks.js:101
 msgid "Show until"
 msgstr ""
 
-#: includes/class-elementor-widget.php:250
-#: assets/blocks.js:99
+#: includes/class-elementor-widget.php:272
+#: assets/blocks.js:102
 msgid "Other times, show"
 msgstr ""
 
-#: includes/class-elementor-widget.php:252
-#: assets/blocks.js:99
+#: includes/class-elementor-widget.php:274
+#: assets/blocks.js:102
 msgid "Nothing"
 msgstr ""
 
-#: includes/class-elementor-widget.php:269
+#: includes/class-elementor-widget.php:291
 msgid "Accent color"
 msgstr ""
 
-#: includes/class-elementor-widget.php:306
+#: includes/class-elementor-widget.php:328
 msgid "Size and font"
 msgstr ""
 
-#: includes/class-elementor-widget.php:359
+#: includes/class-elementor-widget.php:383
 msgid "- Pick a category -"
 msgstr ""
 
-#: includes/class-elementor-widget.php:360
+#: includes/class-elementor-widget.php:384
 #: includes/class-rest.php:331
 msgid "Automatic: newest messages"
 msgstr ""
 
-#: includes/class-elementor-widget.php:361
+#: includes/class-elementor-widget.php:385
 msgid "Automatic: what we feature on our channel"
 msgstr ""
 
-#: includes/class-elementor-widget.php:376
+#: includes/class-elementor-widget.php:400
 msgid "Other (paste an ID)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:391
-#: includes/class-elementor-widget.php:419
-#: assets/blocks.js:110
-#: assets/blocks.js:119
+#: includes/class-elementor-widget.php:415
+#: includes/class-elementor-widget.php:443
+#: assets/blocks.js:113
+#: assets/blocks.js:122
 msgid "Sunday Live"
 msgstr ""
 
-#: includes/class-elementor-widget.php:430
-#: includes/class-elementor-widget.php:521
+#: includes/class-elementor-widget.php:454
+#: includes/class-elementor-widget.php:545
 msgid "Small line above the heading (optional)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:437
+#: includes/class-elementor-widget.php:461
 msgid "Channel (optional)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:439
+#: includes/class-elementor-widget.php:463
 msgid "For a campus page: that campus's channel ID. Empty = whichever is live. Service times and a live link for other platforms are under Faith Stream > Church > Sunday live."
 msgstr ""
 
-#: includes/class-elementor-widget.php:482
-#: includes/class-elementor-widget.php:510
-#: assets/blocks.js:161
-#: assets/blocks.js:171
+#: includes/class-elementor-widget.php:506
+#: includes/class-elementor-widget.php:534
+#: assets/blocks.js:164
+#: assets/blocks.js:174
 msgid "Sermon Library"
 msgstr ""
 
-#: includes/class-elementor-widget.php:528
+#: includes/class-elementor-widget.php:552
 msgid "Only messages in (optional)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:530
+#: includes/class-elementor-widget.php:554
 msgid "A category ID from Faith Stream > Videos. Empty = every message."
 msgstr ""
 
-#: includes/class-elementor-widget.php:574
-#: includes/class-elementor-widget.php:602
-#: assets/blocks.js:134
-#: assets/blocks.js:144
+#: includes/class-elementor-widget.php:598
+#: includes/class-elementor-widget.php:626
+#: assets/blocks.js:137
+#: assets/blocks.js:147
 msgid "Faith TV Channel"
 msgstr ""
 
-#: includes/class-elementor-widget.php:607
+#: includes/class-elementor-widget.php:631
 msgid "Your whole channel: the banner, the Featured slider, every series, the player and search. Use a full-width section. Row layouts, the name and the logo are under Faith Stream > Channel page."
 msgstr ""
 
-#: includes/class-elementor-widget.php:613
-#: assets/blocks.js:145
+#: includes/class-elementor-widget.php:637
+#: assets/blocks.js:148
 msgid "Name in the bar (optional)"
 msgstr ""
 
-#: includes/class-elementor-widget.php:615
-#: assets/blocks.js:145
+#: includes/class-elementor-widget.php:639
+#: assets/blocks.js:148
 msgid "Empty: the name under Faith Stream > Channel page."
 msgstr ""
 
-#: includes/class-elementor-widget.php:621
-#: assets/blocks.js:146
+#: includes/class-elementor-widget.php:645
+#: assets/blocks.js:149
 msgid "Photo behind the rows"
 msgstr ""
 
-#: includes/class-elementor-widget.php:625
-#: assets/blocks.js:148
+#: includes/class-elementor-widget.php:649
+#: assets/blocks.js:151
 msgid "On"
 msgstr ""
 
-#: includes/class-elementor-widget.php:626
-#: assets/blocks.js:149
+#: includes/class-elementor-widget.php:650
+#: assets/blocks.js:152
 msgid "Off"
 msgstr ""
 
-#: includes/class-embed.php:163
+#: includes/class-embed.php:164
 msgid "These videos are not available right now."
 msgstr ""
 
@@ -2660,14 +2706,14 @@ msgstr ""
 
 #. translators: %d: episode number
 #: includes/class-manual.php:242
-#: includes/class-renderer.php:1189
+#: includes/class-renderer.php:1326
 #, php-format
 msgid "Episode %d"
 msgstr ""
 
 #: includes/class-manual.php:277
 #: includes/class-manual.php:375
-#: includes/class-renderer.php:1179
+#: includes/class-renderer.php:1316
 msgid "Episodes"
 msgstr ""
 
@@ -2689,415 +2735,436 @@ msgstr ""
 msgid "Messages from %s."
 msgstr ""
 
-#: includes/class-renderer.php:25
+#: includes/class-renderer.php:26
 msgid "New"
 msgstr ""
 
 #. translators: %d: number of episodes
-#: includes/class-renderer.php:374
+#: includes/class-renderer.php:389
 #, php-format
 msgid "%d episode"
 msgid_plural "%d episodes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-renderer.php:446
+#: includes/class-renderer.php:461
 msgid "More videos"
 msgstr ""
 
-#: includes/class-renderer.php:479
+#: includes/class-renderer.php:494
 msgid "Pause the slideshow"
 msgstr ""
 
-#: includes/class-renderer.php:479
+#: includes/class-renderer.php:494
 msgid "Play the slideshow"
 msgstr ""
 
-#: includes/class-renderer.php:560
-#: includes/class-renderer.php:669
+#: includes/class-renderer.php:575
+#: includes/class-renderer.php:806
 msgid "Watch the series"
 msgstr ""
 
-#: includes/class-renderer.php:563
+#: includes/class-renderer.php:578
 msgid "More episodes"
 msgstr ""
 
-#: includes/class-renderer.php:563
+#: includes/class-renderer.php:578
+#: includes/class-renderer.php:658
 msgid "More series"
 msgstr ""
 
 #. translators: %d: how many there are in total
-#: includes/class-renderer.php:584
+#: includes/class-renderer.php:599
 #, php-format
 msgid "Show all %d"
 msgstr ""
 
+#: includes/class-renderer.php:649
+msgid "Watch their story"
+msgstr ""
+
+#: includes/class-renderer.php:649
+msgid "Watch the stories"
+msgstr ""
+
+#: includes/class-renderer.php:658
+msgid "More stories"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/class-renderer.php:727
+#, php-format
+msgid "%d min"
+msgid_plural "%d min"
+msgstr[0] ""
+msgstr[1] ""
+
 #. translators: %s: series or video title
 #. translators: %s: video title
-#: includes/class-renderer.php:706
-#: includes/class-renderer.php:1191
+#: includes/class-renderer.php:843
+#: includes/class-renderer.php:1328
 #: includes/class-watch.php:197
 #, php-format
 msgid "Watch %s"
 msgstr ""
 
-#: includes/class-renderer.php:727
+#: includes/class-renderer.php:864
 msgid "Previous"
 msgstr ""
 
-#: includes/class-renderer.php:727
+#: includes/class-renderer.php:864
 msgid "Next"
 msgstr ""
 
 #. translators: %s: video id
-#: includes/class-renderer.php:764
+#: includes/class-renderer.php:901
 #, php-format
 msgid "No video on your channel has the ID \"%s\"."
 msgstr ""
 
-#: includes/class-renderer.php:823
+#: includes/class-renderer.php:960
 msgid "Add your service times or live link under Faith Stream > Church > Sunday live."
 msgstr ""
 
-#: includes/class-renderer.php:842
-#: includes/class-renderer.php:1211
+#: includes/class-renderer.php:979
+#: includes/class-renderer.php:1348
 msgid "Replay"
 msgstr ""
 
-#: includes/class-renderer.php:846
-#: includes/class-renderer.php:1213
+#: includes/class-renderer.php:983
+#: includes/class-renderer.php:1350
 msgid "Join us online"
 msgstr ""
 
-#: includes/class-renderer.php:851
-#: includes/class-renderer.php:1214
+#: includes/class-renderer.php:988
+#: includes/class-renderer.php:1351
 msgid "The service is streaming now."
 msgstr ""
 
-#: includes/class-renderer.php:862
-#: includes/class-renderer.php:885
-#: includes/class-renderer.php:1265
+#: includes/class-renderer.php:999
+#: includes/class-renderer.php:1022
+#: includes/class-renderer.php:1402
 msgid "Remind me"
 msgstr ""
 
-#: includes/class-renderer.php:880
+#: includes/class-renderer.php:1017
 msgid "We'll let you know when the service starts."
 msgstr ""
 
-#: includes/class-renderer.php:880
+#: includes/class-renderer.php:1017
 msgid "We'll let you know when a new series starts."
 msgstr ""
 
-#: includes/class-renderer.php:881
-#: includes/class-renderer.php:1266
+#: includes/class-renderer.php:1018
+#: includes/class-renderer.php:1403
 msgid "Email"
 msgstr ""
 
-#: includes/class-renderer.php:882
-#: includes/class-renderer.php:1267
+#: includes/class-renderer.php:1019
+#: includes/class-renderer.php:1404
 msgid "or mobile number"
 msgstr ""
 
-#: includes/class-renderer.php:957
+#: includes/class-renderer.php:1094
 msgid "Find a message: a topic, a speaker, a verse"
 msgstr ""
 
-#: includes/class-renderer.php:962
+#: includes/class-renderer.php:1099
 msgid "Speaker"
 msgstr ""
 
-#: includes/class-renderer.php:963
+#: includes/class-renderer.php:1100
 msgid "Everyone"
 msgstr ""
 
-#: includes/class-renderer.php:971
+#: includes/class-renderer.php:1108
 msgid "Year"
 msgstr ""
 
-#: includes/class-renderer.php:972
+#: includes/class-renderer.php:1109
 msgid "Any year"
 msgstr ""
 
 #. translators: %s: number of messages
-#: includes/class-renderer.php:983
+#: includes/class-renderer.php:1120
 #, php-format
 msgid "%s message"
 msgid_plural "%s messages"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-renderer.php:992
+#: includes/class-renderer.php:1129
 msgid "Load more"
 msgstr ""
 
-#: includes/class-renderer.php:1177
+#: includes/class-renderer.php:1314
 msgid "Close"
 msgstr ""
 
-#: includes/class-renderer.php:1180
+#: includes/class-renderer.php:1317
 msgid "Loading..."
 msgstr ""
 
-#: includes/class-renderer.php:1181
+#: includes/class-renderer.php:1318
 msgid "This video could not be loaded right now."
 msgstr ""
 
-#: includes/class-renderer.php:1182
+#: includes/class-renderer.php:1319
 msgid "The messages could not be loaded right now."
 msgstr ""
 
-#: includes/class-renderer.php:1183
+#: includes/class-renderer.php:1320
 msgid "Reconnecting..."
 msgstr ""
 
 #. translators: %s: the church's video website, e.g. tv.faithtabernacle.com
-#: includes/class-renderer.php:1185
+#: includes/class-renderer.php:1322
 #, php-format
 msgid "Watch on %s"
 msgstr ""
 
 #. translators: %s: the church's video website, e.g. tv.faithtabernacle.com
-#: includes/class-renderer.php:1185
+#: includes/class-renderer.php:1322
 msgid "Watch on our channel"
 msgstr ""
 
-#: includes/class-renderer.php:1192
+#: includes/class-renderer.php:1329
 msgid "Up next"
 msgstr ""
 
 #. translators: %d: seconds
-#: includes/class-renderer.php:1194
+#: includes/class-renderer.php:1331
 #, php-format
 msgid "Starts in %d"
 msgstr ""
 
-#: includes/class-renderer.php:1195
+#: includes/class-renderer.php:1332
 msgid "Play now"
 msgstr ""
 
-#: includes/class-renderer.php:1197
+#: includes/class-renderer.php:1334
 msgid "More like this"
 msgstr ""
 
-#: includes/class-renderer.php:1198
+#: includes/class-renderer.php:1335
 msgid "Watch again"
 msgstr ""
 
-#: includes/class-renderer.php:1200
+#: includes/class-renderer.php:1337
 msgid "Copy link"
 msgstr ""
 
-#: includes/class-renderer.php:1201
+#: includes/class-renderer.php:1338
 msgid "Link copied"
 msgstr ""
 
 #. translators: %s: time like 12:40
-#: includes/class-renderer.php:1203
+#: includes/class-renderer.php:1340
 #, php-format
 msgid "Start at %s"
 msgstr ""
 
 #. translators: %s: time like 12:40
-#: includes/class-renderer.php:1205
+#: includes/class-renderer.php:1342
 #, php-format
 msgid "Picking up where you left off (%s)"
 msgstr ""
 
-#: includes/class-renderer.php:1206
+#: includes/class-renderer.php:1343
 msgid "Start over"
 msgstr ""
 
-#: includes/class-renderer.php:1207
+#: includes/class-renderer.php:1344
 msgid "Watched"
 msgstr ""
 
 #. translators: %s: countdown like 2d 4h 10m
-#: includes/class-renderer.php:1218
+#: includes/class-renderer.php:1355
 #, php-format
 msgid "Starts in %s"
 msgstr ""
 
-#: includes/class-renderer.php:1221
+#: includes/class-renderer.php:1358
 msgid "We're live"
 msgstr ""
 
-#: includes/class-renderer.php:1223
+#: includes/class-renderer.php:1360
 msgid "Thank you! We'll remind you."
 msgstr ""
 
-#: includes/class-renderer.php:1224
+#: includes/class-renderer.php:1361
 msgid "That did not go through. Please try again."
 msgstr ""
 
-#: includes/class-renderer.php:1225
+#: includes/class-renderer.php:1362
 msgid "No messages match. Try other words."
 msgstr ""
 
 #. translators: %s: number
-#: includes/class-renderer.php:1227
+#: includes/class-renderer.php:1364
 #, php-format
 msgid "%s messages"
 msgstr ""
 
-#: includes/class-renderer.php:1228
+#: includes/class-renderer.php:1365
 msgid "1 message"
 msgstr ""
 
-#: includes/class-renderer.php:1231
+#: includes/class-renderer.php:1368
 msgid "Count me present"
 msgstr ""
 
-#: includes/class-renderer.php:1232
+#: includes/class-renderer.php:1369
 msgid "Watching from home? Be counted in today's attendance."
 msgstr ""
 
-#: includes/class-renderer.php:1233
+#: includes/class-renderer.php:1370
 msgid "Sign in once. After a few minutes of the service, you are checked in automatically."
 msgstr ""
 
-#: includes/class-renderer.php:1234
+#: includes/class-renderer.php:1371
 msgid "Email or first name"
 msgstr ""
 
-#: includes/class-renderer.php:1235
+#: includes/class-renderer.php:1372
 msgid "Password"
 msgstr ""
 
-#: includes/class-renderer.php:1236
+#: includes/class-renderer.php:1373
 msgid "First letter of your last name"
 msgstr ""
 
-#: includes/class-renderer.php:1237
+#: includes/class-renderer.php:1374
 msgid "Your church account (the one you use for the church app)"
 msgstr ""
 
-#: includes/class-renderer.php:1238
+#: includes/class-renderer.php:1375
 msgid "Sign in"
 msgstr ""
 
-#: includes/class-renderer.php:1239
+#: includes/class-renderer.php:1376
 msgid "Or just your email and name"
 msgstr ""
 
-#: includes/class-renderer.php:1240
+#: includes/class-renderer.php:1377
 msgid "Your name"
 msgstr ""
 
-#: includes/class-renderer.php:1241
+#: includes/class-renderer.php:1378
 msgid "Use my email"
 msgstr ""
 
 #. translators: %s: the viewer's name
-#: includes/class-renderer.php:1243
+#: includes/class-renderer.php:1380
 #, php-format
 msgid "Signed in as %s"
 msgstr ""
 
-#: includes/class-renderer.php:1244
+#: includes/class-renderer.php:1381
 msgid "Not you?"
 msgstr ""
 
-#: includes/class-renderer.php:1245
+#: includes/class-renderer.php:1382
 msgid "You're checked in. Thank you for joining us!"
 msgstr ""
 
-#: includes/class-renderer.php:1246
+#: includes/class-renderer.php:1383
 msgid "We couldn't check you in automatically. Let the church office know you joined online."
 msgstr ""
 
-#: includes/class-renderer.php:1247
+#: includes/class-renderer.php:1384
 msgid "Attendance counts while the service is live, during service times."
 msgstr ""
 
 #. translators: 1: minutes watched, 2: minutes needed
-#: includes/class-renderer.php:1249
+#: includes/class-renderer.php:1386
 #, php-format
 msgid "Watched %1$d of %2$d min. Keep watching and you'll be checked in."
 msgstr ""
 
-#: includes/class-renderer.php:1250
+#: includes/class-renderer.php:1387
 msgid "Watching with family?"
 msgstr ""
 
-#: includes/class-renderer.php:1251
+#: includes/class-renderer.php:1388
 msgid "Who's watching with you?"
 msgstr ""
 
-#: includes/class-renderer.php:1252
+#: includes/class-renderer.php:1389
 msgid "already checked in"
 msgstr ""
 
-#: includes/class-renderer.php:1253
+#: includes/class-renderer.php:1390
 msgid "Check them in"
 msgstr ""
 
-#: includes/class-renderer.php:1254
+#: includes/class-renderer.php:1391
 msgid "Thank you! They're checked in too."
 msgstr ""
 
-#: includes/class-renderer.php:1255
+#: includes/class-renderer.php:1392
 msgid "No one else is in your household on file."
 msgstr ""
 
-#: includes/class-renderer.php:1256
+#: includes/class-renderer.php:1393
 msgid "Continue watching"
 msgstr ""
 
-#: includes/class-renderer.php:1257
+#: includes/class-renderer.php:1394
 msgid "Scroll back"
 msgstr ""
 
-#: includes/class-renderer.php:1258
+#: includes/class-renderer.php:1395
 msgid "Scroll forward"
 msgstr ""
 
 #. translators: %d: minutes
-#: includes/class-renderer.php:1260
+#: includes/class-renderer.php:1397
 #, php-format
 msgid "%d min left"
 msgstr ""
 
-#: includes/class-renderer.php:1261
+#: includes/class-renderer.php:1398
 msgid "Listen"
 msgstr ""
 
-#: includes/class-renderer.php:1262
+#: includes/class-renderer.php:1399
 msgid "Watch the video"
 msgstr ""
 
-#: includes/class-renderer.php:1263
+#: includes/class-renderer.php:1400
 msgid "Transcript"
 msgstr ""
 
-#: includes/class-renderer.php:1264
+#: includes/class-renderer.php:1401
 msgid "Remind me when a new series starts"
 msgstr ""
 
-#: includes/class-renderer.php:1268
+#: includes/class-renderer.php:1405
 msgctxt "days, in a countdown"
 msgid "d"
 msgstr ""
 
-#: includes/class-renderer.php:1269
+#: includes/class-renderer.php:1406
 msgctxt "hours, in a countdown"
 msgid "h"
 msgstr ""
 
-#: includes/class-renderer.php:1270
+#: includes/class-renderer.php:1407
 msgctxt "minutes, in a countdown"
 msgid "m"
 msgstr ""
 
-#: includes/class-renderer.php:1271
+#: includes/class-renderer.php:1408
 msgctxt "seconds, in a countdown"
 msgid "s"
 msgstr ""
 
-#: includes/class-renderer.php:1282
+#: includes/class-renderer.php:1419
 msgid "Faith TV Series:"
 msgstr ""
 
-#: includes/class-renderer.php:1284
+#: includes/class-renderer.php:1421
 msgid "(Only people who can edit this page see this note.)"
 msgstr ""
 
@@ -3334,62 +3401,70 @@ msgstr ""
 msgid "YouTube refused the request: %s"
 msgstr ""
 
-#: assets/blocks.js:71
+#: assets/blocks.js:39
+msgid "Faith Stories (a quote first)"
+msgstr ""
+
+#: assets/blocks.js:72
 msgid "A row of series or messages from your channel."
 msgstr ""
 
-#: assets/blocks.js:78
+#: assets/blocks.js:79
 msgid "- Pick what to show -"
 msgstr ""
 
-#: assets/blocks.js:83
+#: assets/blocks.js:84
 msgid "Or one video (its ID)"
 msgstr ""
 
-#: assets/blocks.js:84
+#: assets/blocks.js:85
 msgid "How many to show (0 = all)"
 msgstr ""
 
-#: assets/blocks.js:86
+#: assets/blocks.js:87
 msgid "Look"
 msgstr ""
 
-#: assets/blocks.js:92
+#: assets/blocks.js:93
+msgid "Beside \"Watch their story\", like \"Share your story\"."
+msgstr ""
+
+#: assets/blocks.js:95
 msgid "Rotate every (seconds, 0 = off)"
 msgstr ""
 
-#: assets/blocks.js:93
+#: assets/blocks.js:96
 msgid "Open videos on your channel instead of here"
 msgstr ""
 
-#: assets/blocks.js:96
+#: assets/blocks.js:99
 msgid "Show this section only between these dates, like a series until Easter. Dates like 2026-04-05, in your site's time zone."
 msgstr ""
 
-#: assets/blocks.js:111
+#: assets/blocks.js:114
 msgid "Countdown to the next service, the live stream while it is on, then the replay."
 msgstr ""
 
-#: assets/blocks.js:122
+#: assets/blocks.js:125
 msgid "Channel (optional, for a campus)"
 msgstr ""
 
-#: assets/blocks.js:122
+#: assets/blocks.js:125
 msgid "Leave empty for whichever channel is live."
 msgstr ""
 
-#: assets/blocks.js:135
+#: assets/blocks.js:138
 msgid "Your whole channel on this page, like your TV site: the banner, the Featured slider, every series, the player and search. Visitors never leave your website."
 msgstr ""
 
-#: assets/blocks.js:162
+#: assets/blocks.js:165
 msgid "Every message, newest first, with search and filters by speaker and year."
 msgstr ""
 
-#: assets/blocks.js:172
+#: assets/blocks.js:175
 msgid "Only messages in"
 msgstr ""
 
-#: assets/blocks.js:172
+#: assets/blocks.js:175
 msgid "Everything"
 msgstr ""

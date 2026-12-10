@@ -11,8 +11,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 class FTVS_Settings {
 
 	const OPTION   = 'ftvs_settings';
-	const LAYOUTS  = array( 'showcase', 'coverflow', 'list', 'row', 'grid', 'library' );
-	const MLAYOUTS = array( 'auto', 'same', 'showcase', 'coverflow', 'list', 'row', 'grid', 'library' );
+	const LAYOUTS  = array( 'showcase', 'coverflow', 'list', 'row', 'grid', 'stories', 'library' );
+	const MLAYOUTS = array( 'auto', 'same', 'showcase', 'coverflow', 'list', 'row', 'grid', 'stories', 'library' );
 	const STYLES   = array( 'bold', 'soft', 'minimal' );
 	const SOURCES  = array( 'gideo', 'faithstream', 'youtube', 'demo' );
 
@@ -269,7 +269,7 @@ class FTVS_Settings {
 		$out = array();
 		foreach ( (array) $raw as $id => $style ) {
 			$id = is_string( $id ) || is_int( $id ) ? (string) $id : '';
-			if ( preg_match( '/^[A-Za-z0-9_-]{1,128}$/D', $id ) && is_string( $style ) && in_array( $style, array( 'hero', 'slider', 'tiles', 'videos', 'hide' ), true ) && count( $out ) < 100 ) {
+			if ( preg_match( '/^[A-Za-z0-9_-]{1,128}$/D', $id ) && is_string( $style ) && in_array( $style, array( 'hero', 'slider', 'tiles', 'videos', 'stories', 'hide' ), true ) && count( $out ) < 100 ) {
 				$out[ $id ] = $style;
 			}
 		}

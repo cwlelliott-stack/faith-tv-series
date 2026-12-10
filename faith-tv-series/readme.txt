@@ -28,9 +28,15 @@ What you can put on a page (Elementor widget, block, or shortcode):
   slider, a row for each group of series, series pages with a row per season, the player,
   search and Sunday live. People never leave your website, every view has its own address (so
   Back, sharing and Google work), and on your Watch page the addresses are tidy
-  (/watch/series/name/). Set it up under Faith Stream > Channel page.
-* Videos: any row or series, in five layouts (Showcase, 3D carousel, Featured + list, Row, Grid),
-  or two automatic picks: the newest messages, and what you feature on your channel.
+  (/watch/series/name/). A row named like "Faith Stories" (or "Testimonies") shows what each
+  person said under their picture. Set it up under Faith Stream > Channel page.
+* Videos: any row or series, in six layouts (Showcase, 3D carousel, Featured + list, Row, Grid,
+  Faith Stories), or two automatic picks: the newest messages, and what you feature on your
+  channel.
+* Faith Stories, for testimony videos: the newest story big, with what the person said first (type
+  the quote, in quote marks, as the video's description on your channel), then a row of the other
+  stories, each with a line of what they said. An optional second button, like "Share your story",
+  can link to a form.
 * One video, with a big play button, for a blog post or landing page.
 * Sunday Live: "Next service: Sunday 10:30" with a countdown, the live stream as soon as it
   starts, then the replay. Faith Stream churches get this automatically; others paste their live
@@ -78,7 +84,8 @@ Shortcodes (leave any option out to use the Look & feel defaults):
   (one video), from / until / otherwise (show between dates, e.g. from="2026-03-01"
   until="2026-04-06" otherwise="@newest"), next="off" or next_label / next_url, and text size and
   color per part (heading_size, heading_color, eyebrow_, series_, card_, text_, meta_).
-  category="@newest" and category="@featured" pick themselves.
+  category="@newest" and category="@featured" pick themselves. layout="stories" (Faith Stories)
+  also takes button_label and button_url for its second button.
 * [faith_tv_live] with title, eyebrow, theme, channel="<campus channel id>".
 * [faith_tv_library] with title, eyebrow, theme, category (only messages in one row), per.
 * [faith_tv_channel] with name (in its bar), logo (a picture address) and backdrop="on|off".

@@ -254,8 +254,8 @@ function test_channel_home_rows_follow_faith_stream_layouts() {
 	ftvs_t_ch_fs();
 	$rows = FTVS_Channel::home_rows();
 	assert_not_error( $rows );
-	assert_same( array( 'hero', 'slider', 'tiles', 'videos' ), wp_list_pluck( $rows, 'style' ) );
-	assert_same( array( 'hero', 'slider', 'tiles', 'videos' ), wp_list_pluck( $rows, 'auto' ) );
+	assert_same( array( 'hero', 'slider', 'tiles', 'stories' ), wp_list_pluck( $rows, 'style' ), 'a row of videos named Faith Stories gets story cards' );
+	assert_same( array( 'hero', 'slider', 'tiles', 'stories' ), wp_list_pluck( $rows, 'auto' ) );
 	assert_same( array( 'long-game', 'kids-rock-show' ), wp_list_pluck( $rows[1]['categories'], 'id' ) );
 }
 
@@ -280,7 +280,52 @@ function test_channel_home_rows_guess_gideo_layouts_like_the_tv_site() {
 	$rows = FTVS_Channel::home_rows();
 	assert_not_error( $rows );
 	assert_same( array( 'Welcome', 'Featured', 'Kids Rock', 'Faith Stories' ), wp_list_pluck( $rows, 'title' ) );
-	assert_same( array( 'hero', 'slider', 'tiles', 'videos' ), wp_list_pluck( $rows, 'style' ), 'first row of videos = banner, "Featured" = slider, series = tiles' );
+	assert_same( array( 'hero', 'slider', 'tiles', 'stories' ), wp_list_pluck( $rows, 'style' ), 'first row of videos = banner, "Featured" = slider, series = tiles, Faith Stories = story cards' );
+}
+
+function test_channel_stories_rows_are_found_by_name() {
+	foreach ( array( 'Faith Stories', 'Stories of Hope', 'My Story', 'Testimonies', 'Testimony Tuesday', 'Historias de fe', 'Testimonios' ) as $name ) {
+		assert_true( FTVS_Channel::stories_name( $name ), $name );
+	}
+	foreach ( array( 'Sermon Series', 'History of the Church', 'Storyline', 'Kids Rock', '' ) as $name ) {
+		assert_false( FTVS_Channel::stories_name( $name ), $name );
+	}
+}
+
+function test_channel_stories_row_can_go_back_to_a_plain_row() {
+	ftvs_t_ch_fs( array( 'channel_rows' => array( 'faith-stories' => 'videos' ) ) );
+	$rows = FTVS_Channel::home_rows();
+	assert_same( 'videos', $rows[3]['style'] );
+	assert_same( 'stories', $rows[3]['auto'], 'what automatic would be, for the admin screen' );
+	$html = ftvs_t_ch_view( 'home' )['html'];
+	assert_not_contains( 'ftvc-card--story', $html );
+	assert_contains( 'data-ftvc="video|a-place-to-grow|faith-stories"', $html );
+}
+
+function test_channel_stories_row_and_page_show_what_each_person_said() {
+	$ids = ftvs_t_ch_gideo();
+	// The same listing, now with the quotes the church typed as descriptions (checked before the general route).
+	array_unshift(
+		$GLOBALS['ftvs_t_routes'],
+		array(
+			'CategoryID=' . $ids['stories'],
+			ftvs_t_gideo_xml(
+				'<video id="bb01"><type>video</type><parent>' . $ids['stories'] . '</parent><title>A Place to Grow</title><description>' . "\u{201C}" . 'The atmosphere was so joyful.' . "\u{201D}" . '</description><image>https://cdn.gideo.video/img/bb01.jpg</image><length>626</length><added>2026-08-10 07:36:37</added></video>'
+				. '<video id="bb02"><type>video</type><parent>' . $ids['stories'] . '</parent><title>Made New</title><description>Tom &amp; Ann tell how they came back.</description><image>https://cdn.gideo.video/img/bb02.jpg</image><length>510</length><added>2026-07-01 10:00:00</added></video>'
+			),
+		)
+	);
+	$html = ftvs_t_ch_view( 'home' )['html'];
+	assert_contains( 'data-style="stories"', $html );
+	assert_contains( '<span class="ftvc-card__quote">The atmosphere was so joyful.</span>', $html, 'the quote without its quote marks (the card draws its own)' );
+	assert_contains( 'aria-label="Watch their story: A Place to Grow"', $html );
+	assert_contains( 'data-ftvc="video|bb01|' . $ids['stories'] . '"', $html, 'it plays inside the channel, in its own row' );
+	assert_not_contains( 'Tom &amp; Ann tell', $html, 'a description that is not a quote is not shown as one' );
+
+	$page = ftvs_t_ch_view( 'series', $ids['stories'] )['html'];
+	assert_contains( 'ftvc-grid--stories', $page );
+	assert_contains( '2 stories', $page );
+	assert_contains( 'The atmosphere was so joyful.', $page );
 }
 
 function test_channel_home_view_faith_stream() {

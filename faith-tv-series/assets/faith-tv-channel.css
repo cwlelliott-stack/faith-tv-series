@@ -746,6 +746,56 @@
 	text-overflow: ellipsis;
 }
 
+/* Faith Stories: what each person said under their picture, so a few bigger cards. */
+.ftvc-row[data-style="stories"] .ftvc-track {
+	--per: 3.4;
+}
+
+@media (max-width: 1100px) {
+	.ftvc-row[data-style="stories"] .ftvc-track {
+		--per: 2.4;
+	}
+}
+
+@media (max-width: 767px) {
+	.ftvc-row[data-style="stories"] .ftvc-track {
+		--per: 1.25;
+	}
+}
+
+.ftvc-card__quote {
+	display: -webkit-box;
+	margin-top: 12px;
+	overflow: hidden;
+	color: var(--ftvc-muted);
+	font-size: 15px;
+	font-style: italic;
+	line-height: 1.45;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+.ftvc-card__quote::before {
+	content: "\201C";
+	color: var(--ftvc-accent);
+	font-style: normal;
+	font-weight: 900;
+}
+
+.ftvc-card__quote::after {
+	content: "\201D";
+}
+
+.ftvc-card--story .ftvc-card__title {
+	margin-top: 8px;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+}
+
+.ftvc-grid--stories {
+	row-gap: 34px;
+}
+
 /* A Featured slide: black box, picture with the name over it, the description, a round arrow. */
 .ftvc-feature {
 	display: flex;

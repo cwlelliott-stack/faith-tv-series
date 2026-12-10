@@ -3,6 +3,7 @@
  * The shortcodes. The Elementor widgets and blocks render through here too.
  *
  *   [faith_tv_series category="..."]   a row, series or automatic pick, in any layout
+ *   [faith_tv_series category="..." layout="stories"]   testimony videos: a quote first, then the person's story
  *   [faith_tv_series video="..."]      one video
  *   [faith_tv_live]                    Sunday live: countdown, live stream, replay
  *   [faith_tv_library]                 the searchable sermon library
@@ -15,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class FTVS_Renderer {
 
-	const LAYOUTS = array( 'showcase', 'coverflow', 'list', 'row', 'grid', 'library' );
+	const LAYOUTS = array( 'showcase', 'coverflow', 'list', 'row', 'grid', 'stories', 'library' );
 	// A 1x1 transparent picture: what the hidden (other device's) layout downloads instead of its hero.
 	const BLANK = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
@@ -112,6 +113,9 @@ class FTVS_Renderer {
 			'next'          => '',
 			'next_label'    => '',
 			'next_url'      => '',
+			// The section's own button, beside "Watch" (the stories layout): "Share your story" -> a form.
+			'button_label'  => '',
+			'button_url'    => '',
 			// Text size / color per part, e.g. heading_size="48" heading_color="#ffffff".
 			'heading_size'  => null,
 			'heading_color' => null,
@@ -230,6 +234,7 @@ class FTVS_Renderer {
 			'descs' => $descs,
 			'more'  => FTVS_Catalog::category_link( $found['id'] ),
 			'kinds' => $data['categories'] ? 'category' : 'video',
+			'button' => self::section_button( $atts ),
 		);
 
 		$mobile_choice = null === $atts['mobile_layout'] || '' === $atts['mobile_layout'] || 'default' === $atts['mobile_layout'] ? FTVS_Settings::get( 'mobile_layout' ) : $atts['mobile_layout'];
@@ -327,8 +332,16 @@ class FTVS_Renderer {
 			'list'      => 'list',
 			'row'       => 'row',
 			'grid'      => 'list',
+			'stories'   => 'stories',
 		);
 		return isset( $auto[ $desktop ] ) ? $auto[ $desktop ] : 'list';
+	}
+
+	/** The section's own button (label and address), or null. */
+	private static function section_button( $atts ) {
+		$label = trim( (string) $atts['button_label'] );
+		$url   = esc_url_raw( trim( (string) $atts['button_url'] ) );
+		return '' !== $label && '' !== $url ? array( 'label' => $label, 'url' => $url ) : null;
 	}
 
 	/** This section's next-step override as JSON for the script ('' = the site's). */
@@ -356,6 +369,8 @@ class FTVS_Renderer {
 				self::coverflow( $items, $ctx );
 			} elseif ( 'list' === $layout ) {
 				self::featured_list( $items, $ctx );
+			} elseif ( 'stories' === $layout ) {
+				self::stories( $items, $ctx );
 			} else {
 				self::cards( $items, $ctx, $layout );
 			}
@@ -588,6 +603,128 @@ class FTVS_Renderer {
 			<?php endif; ?>
 		</div>
 		<?php
+	}
+
+	/**
+	 * Faith Stories: testimony videos, where what someone said matters more than the artwork. The newest story
+	 * big, with its quote, and the others in a row under it, each with a line of what they said. Every story
+	 * plays right here.
+	 */
+	private static function stories( $items, $ctx ) {
+		$first = $items[0];
+		$rest  = array_slice( $items, 1 );
+		$attrs = self::card_attrs( $first, $ctx );
+		$said  = self::story_quote( $first['item']['description'] );
+		?>
+		<div class="ftvs-stories">
+			<div class="ftvs-stories__feature">
+				<a class="ftvs__card ftvs-stories__art" <?php echo $attrs; // phpcs:ignore WordPress.Security.EscapeOutput ?> aria-label="<?php echo esc_attr( self::story_label( $first ) ); ?>">
+					<span class="ftvs__thumb">
+						<?php echo self::hero_img( self::art( $first ), $ctx ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+						<span class="ftvs__play ftvs__play--big" aria-hidden="true"><?php echo self::play_icon( 34 ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span>
+					</span>
+				</a>
+				<div class="ftvs-stories__copy">
+					<p class="ftvs-kicker">
+						<?php if ( '' !== $ctx['badge'] ) : ?>
+							<span class="ftvs-badge"><?php echo esc_html( $ctx['badge'] ); ?></span>
+						<?php endif; ?>
+						<?php if ( '' !== $ctx['label'] ) : ?>
+							<span class="ftvs-kicker__label"><?php echo esc_html( $ctx['label'] ); ?></span>
+						<?php endif; ?>
+					</p>
+					<?php if ( '' !== $said['quote'] ) : ?>
+						<blockquote class="<?php echo esc_attr( 'ftvs-stories__quote' . ( self::text_length( $said['quote'] ) <= 70 ? ' is-short' : '' ) ); ?>"><p><?php echo esc_html( $said['quote'] ); ?></p></blockquote>
+					<?php endif; ?>
+					<h3 class="ftvs-feature__title ftvs-stories__title"><?php echo esc_html( $first['item']['title'] ); ?></h3>
+					<?php if ( '' !== $first['meta'] ) : ?>
+						<p class="ftvs-feature__meta"><?php echo esc_html( self::story_meta( $first ) ); ?></p>
+					<?php endif; ?>
+					<?php if ( '' !== $said['text'] ) : ?>
+						<p class="ftvs-feature__desc"><?php echo esc_html( $said['text'] ); ?></p>
+					<?php endif; ?>
+					<div class="ftvs-show__actions">
+						<a class="ftvs-btn ftvs-btn--primary" data-ftvs-open <?php echo $attrs; // phpcs:ignore WordPress.Security.EscapeOutput ?>>
+							<?php echo self::play_icon( 18 ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+							<span><?php echo 'video' === $first['kind'] ? esc_html__( 'Watch their story', 'faith-tv-series' ) : esc_html__( 'Watch the stories', 'faith-tv-series' ); ?></span>
+						</a>
+						<?php if ( ! empty( $ctx['button'] ) ) : ?>
+							<a class="ftvs-btn ftvs-btn--light" href="<?php echo esc_url( $ctx['button']['url'] ); ?>"><?php echo esc_html( $ctx['button']['label'] ); ?></a>
+						<?php endif; ?>
+					</div>
+				</div>
+			</div>
+			<?php if ( $rest ) : ?>
+				<p class="ftvs-stories__label"><span><?php echo 'video' === $ctx['kinds'] ? esc_html__( 'More stories', 'faith-tv-series' ) : esc_html__( 'More series', 'faith-tv-series' ); ?></span></p>
+				<div class="ftvs__viewport ftvs-stories__more">
+					<?php self::arrow( 'prev' ); ?>
+					<ul class="ftvs__track" role="list" data-ftvs-track>
+						<?php foreach ( $rest as $entry ) : ?>
+							<?php $line = self::story_quote( $entry['item']['description'] ); ?>
+							<li class="ftvs__item ftvs-story">
+								<a class="ftvs__card" <?php echo self::card_attrs( $entry, $ctx ); // phpcs:ignore WordPress.Security.EscapeOutput ?> aria-label="<?php echo esc_attr( self::story_label( $entry ) ); ?>">
+									<span class="ftvs__thumb">
+										<?php if ( $entry['item']['image'] ) : ?>
+											<img src="<?php echo esc_url( $entry['item']['image'] ); ?>"<?php echo self::srcset( $entry['item']['image'], '(max-width: 600px) 72vw, 330px' ); // phpcs:ignore WordPress.Security.EscapeOutput ?> alt="" loading="lazy" decoding="async">
+										<?php endif; ?>
+										<span class="ftvs__play" aria-hidden="true"><?php echo self::play_icon(); // phpcs:ignore WordPress.Security.EscapeOutput ?></span>
+									</span>
+									<?php if ( '' !== $line['quote'] ) : ?>
+										<span class="ftvs-story__quote"><?php echo esc_html( $line['quote'] ); ?></span>
+									<?php endif; ?>
+									<span class="ftvs__name"><?php echo esc_html( $entry['item']['title'] ); ?></span>
+									<?php if ( '' !== $entry['meta'] ) : ?>
+										<span class="ftvs__meta"><?php echo esc_html( self::story_meta( $entry ) ); ?></span>
+									<?php endif; ?>
+								</a>
+							</li>
+						<?php endforeach; ?>
+					</ul>
+					<?php self::arrow( 'next' ); ?>
+				</div>
+			<?php endif; ?>
+		</div>
+		<?php
+	}
+
+	/**
+	 * What someone said, out of a story's description: "I never pushed, but I prayed." gives the words without
+	 * their quote marks (the layout draws its own). A description that isn't a quote stays plain text.
+	 *
+	 * @return array { quote, text } One of them is ''.
+	 */
+	public static function story_quote( $description ) {
+		$text = trim( (string) $description );
+		if ( preg_match( '/^["\x{201C}\x{201D}\x{201E}\x{00AB}](.+)["\x{201C}\x{201D}\x{00BB}]\s*$/us', $text, $m ) && '' !== trim( $m[1] ) ) {
+			return array(
+				'quote' => trim( $m[1] ),
+				'text'  => '',
+			);
+		}
+		return array(
+			'quote' => '',
+			'text'  => $text,
+		);
+	}
+
+	private static function text_length( $text ) {
+		return function_exists( 'mb_strlen' ) ? mb_strlen( $text ) : strlen( $text );
+	}
+
+	/** "Watch their story: A Place to Grow" for screen readers. */
+	private static function story_label( $entry ) {
+		/* translators: %s: the story's title */
+		return 'video' === $entry['kind'] ? sprintf( __( 'Watch their story: %s', 'faith-tv-series' ), $entry['item']['title'] ) : self::watch_label( $entry );
+	}
+
+	/** "15 min" for a story ("3 episodes" stays as it is for a series). */
+	private static function story_meta( $entry ) {
+		if ( 'video' !== $entry['kind'] || empty( $entry['item']['length'] ) ) {
+			return $entry['meta'];
+		}
+		$mins = max( 1, (int) round( (int) $entry['item']['length'] / 60 ) );
+		/* translators: %d: minutes */
+		return sprintf( _n( '%d min', '%d min', $mins, 'faith-tv-series' ), $mins );
 	}
 
 	/** Plain sliding row or grid. */

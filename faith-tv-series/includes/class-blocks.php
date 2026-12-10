@@ -47,6 +47,8 @@ class FTVS_Blocks {
 					'from'         => $text,
 					'until'        => $text,
 					'otherwise'    => $text,
+					'buttonLabel'  => $text,
+					'buttonUrl'    => $text,
 					'limit'        => array( 'type' => 'number', 'default' => 0 ),
 					'autoplay'     => array( 'type' => 'number', 'default' => 7 ),
 					'openChannel'  => array( 'type' => 'boolean', 'default' => false ),
@@ -130,6 +132,8 @@ class FTVS_Blocks {
 				'limit'         => (int) $a['limit'],
 				'autoplay'      => (int) $a['autoplay'],
 				'play'          => ! empty( $a['openChannel'] ) ? 'faithtv' : 'site',
+				'button_label'  => isset( $a['buttonLabel'] ) ? (string) $a['buttonLabel'] : '',
+				'button_url'    => isset( $a['buttonUrl'] ) ? (string) $a['buttonUrl'] : '',
 			)
 		) );
 	}
